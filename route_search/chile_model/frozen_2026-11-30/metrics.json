@@ -1,0 +1,247 @@
+{
+  "recent_reference_months": [
+    "2025-10",
+    "2026-09"
+  ],
+  "recent": {
+    "last": {
+      "n": 12,
+      "mae": 0.28963158333333333,
+      "median_abs_error": 0.19193950000000004,
+      "rmse": 0.3769809924298792,
+      "change_mae_pp": 15.661880680637031,
+      "worst_month": "2026-08",
+      "worst_abs_error": 0.804522
+    },
+    "mean3": {
+      "n": 12,
+      "mae": 0.22053613888888887,
+      "median_abs_error": 0.16317250000000005,
+      "rmse": 0.3259670757363984,
+      "change_mae_pp": 12.403245881542604,
+      "worst_month": "2026-06",
+      "worst_abs_error": 0.9543679999999999
+    },
+    "year_ago": {
+      "n": 12,
+      "mae": 0.4106504166666667,
+      "median_abs_error": 0.276296,
+      "rmse": 0.5539054990798672,
+      "change_mae_pp": 23.876652016871418,
+      "worst_month": "2025-12",
+      "worst_abs_error": 1.14994
+    },
+    "ridge": {
+      "n": 12,
+      "mae": 0.2355809163079745,
+      "median_abs_error": 0.1561123399732467,
+      "rmse": 0.35598437901059227,
+      "change_mae_pp": 12.771713203671299,
+      "worst_month": "2026-06",
+      "worst_abs_error": 0.9703867973078002
+    },
+    "ridge_cohort": {
+      "n": 12,
+      "mae": 0.22762286412670094,
+      "median_abs_error": 0.14484063541018477,
+      "rmse": 0.34070396898758426,
+      "change_mae_pp": 12.457575601251428,
+      "worst_month": "2026-06",
+      "worst_abs_error": 0.9744719212204478
+    }
+  },
+  "early": {
+    "last": {
+      "n": 67,
+      "mae": 0.2167467164179105,
+      "median_abs_error": 0.16718900000000003,
+      "rmse": 0.28894777646596775,
+      "change_mae_pp": 11.284602493778138,
+      "worst_month": "2024-12",
+      "worst_abs_error": 0.9095879999999998
+    },
+    "mean3": {
+      "n": 67,
+      "mae": 0.2115859402985075,
+      "median_abs_error": 0.16906566666666656,
+      "rmse": 0.28974015044127843,
+      "change_mae_pp": 11.295317815807811,
+      "worst_month": "2024-12",
+      "worst_abs_error": 1.1020793333333334
+    },
+    "year_ago": {
+      "n": 67,
+      "mae": 0.2476621343283582,
+      "median_abs_error": 0.16360700000000006,
+      "rmse": 0.3301443403787266,
+      "change_mae_pp": 13.754728327312678,
+      "worst_month": "2024-12",
+      "worst_abs_error": 0.9123350000000001
+    },
+    "ridge": {
+      "n": 67,
+      "mae": 0.2126498277327126,
+      "median_abs_error": 0.18931556652002657,
+      "rmse": 0.27708661117299876,
+      "change_mae_pp": 11.279142533713483,
+      "worst_month": "2024-12",
+      "worst_abs_error": 1.0030728303657948
+    },
+    "ridge_cohort": {
+      "n": 67,
+      "mae": 0.21404189257062717,
+      "median_abs_error": 0.18959228499453085,
+      "rmse": 0.2796516565548742,
+      "change_mae_pp": 11.342948035825216,
+      "worst_month": "2024-12",
+      "worst_abs_error": 1.0036844069636048
+    }
+  },
+  "early_first": "2020-03",
+  "early_last": "2025-09",
+  "recent_only_2024_forward_history": {
+    "last": {
+      "n": 12,
+      "mae": 0.28963158333333333,
+      "median_abs_error": 0.19193950000000004,
+      "rmse": 0.3769809924298792,
+      "change_mae_pp": 15.661880680637031,
+      "worst_month": "2026-08",
+      "worst_abs_error": 0.804522
+    },
+    "mean3": {
+      "n": 12,
+      "mae": 0.22053613888888887,
+      "median_abs_error": 0.16317250000000005,
+      "rmse": 0.3259670757363984,
+      "change_mae_pp": 12.403245881542604,
+      "worst_month": "2026-06",
+      "worst_abs_error": 0.9543679999999999
+    },
+    "year_ago": {
+      "n": 12,
+      "mae": 0.4106504166666667,
+      "median_abs_error": 0.276296,
+      "rmse": 0.5539054990798672,
+      "change_mae_pp": 23.876652016871418,
+      "worst_month": "2025-12",
+      "worst_abs_error": 1.14994
+    },
+    "ridge": {
+      "n": 12,
+      "mae": 0.27726893571570715,
+      "median_abs_error": 0.1810791192136164,
+      "rmse": 0.39567952116478594,
+      "change_mae_pp": 15.149332788426495,
+      "worst_month": "2026-06",
+      "worst_abs_error": 1.0093435387383134
+    },
+    "ridge_cohort": {
+      "n": 12,
+      "mae": 0.2318113122890937,
+      "median_abs_error": 0.14007426414985003,
+      "rmse": 0.3440768990015217,
+      "change_mae_pp": 12.7570106075979,
+      "worst_month": "2026-06",
+      "worst_abs_error": 0.9895971055422508
+    }
+  },
+  "ridge_months_beating_mean3": 7,
+  "selected": "mean3",
+  "recent_per_information_gap": {
+    "2": {
+      "last": {
+        "n": 10,
+        "mae": 0.3161701,
+        "median_abs_error": 0.21921899999999994,
+        "rmse": 0.4068798332457631,
+        "change_mae_pp": 16.741545943366674,
+        "worst_month": "2026-08",
+        "worst_abs_error": 0.804522
+      },
+      "mean3": {
+        "n": 10,
+        "mae": 0.24628109999999998,
+        "median_abs_error": 0.17219416666666665,
+        "rmse": 0.35270052580632133,
+        "change_mae_pp": 13.700087246328232,
+        "worst_month": "2026-06",
+        "worst_abs_error": 0.9543679999999999
+      },
+      "year_ago": {
+        "n": 10,
+        "mae": 0.4282269,
+        "median_abs_error": 0.276296,
+        "rmse": 0.586604431582391,
+        "change_mae_pp": 24.459683350114705,
+        "worst_month": "2025-12",
+        "worst_abs_error": 1.14994
+      },
+      "ridge": {
+        "n": 10,
+        "mae": 0.2659304790782725,
+        "median_abs_error": 0.18649830720516503,
+        "rmse": 0.38677433065683575,
+        "change_mae_pp": 14.218021016046924,
+        "worst_month": "2026-06",
+        "worst_abs_error": 0.9703867973078002
+      },
+      "ridge_cohort": {
+        "n": 10,
+        "mae": 0.25668769247710554,
+        "median_abs_error": 0.1890081757329395,
+        "rmse": 0.3709150036852566,
+        "change_mae_pp": 13.866611606993114,
+        "worst_month": "2026-06",
+        "worst_abs_error": 0.9744719212204478
+      }
+    },
+    "3": {
+      "last": {
+        "n": 2,
+        "mae": 0.15693900000000005,
+        "median_abs_error": 0.15693900000000005,
+        "rmse": 0.15789876000146427,
+        "change_mae_pp": 10.263554366988808,
+        "worst_month": "2026-05",
+        "worst_abs_error": 0.1743220000000001
+      },
+      "mean3": {
+        "n": 2,
+        "mae": 0.09181133333333336,
+        "median_abs_error": 0.09181133333333336,
+        "rmse": 0.12465513332613129,
+        "change_mae_pp": 5.919039057614466,
+        "worst_month": "2025-10",
+        "worst_abs_error": 0.17612966666666674
+      },
+      "year_ago": {
+        "n": 2,
+        "mae": 0.32276800000000005,
+        "median_abs_error": 0.32276800000000005,
+        "rmse": 0.3469063500499811,
+        "change_mae_pp": 20.96149535065498,
+        "worst_month": "2025-10",
+        "worst_abs_error": 0.4499090000000001
+      },
+      "ridge": {
+        "n": 2,
+        "mae": 0.08383310245648468,
+        "median_abs_error": 0.08383310245648468,
+        "rmse": 0.11125355869420776,
+        "change_mae_pp": 5.540174141793168,
+        "worst_month": "2026-05",
+        "worst_abs_error": 0.15697245748950417
+      },
+      "ridge_cohort": {
+        "n": 2,
+        "mae": 0.08229872237467795,
+        "median_abs_error": 0.08229872237467795,
+        "rmse": 0.09265779572808316,
+        "change_mae_pp": 5.412395572542994,
+        "worst_month": "2026-05",
+        "worst_abs_error": 0.12487086590401963
+      }
+    }
+  }
+}

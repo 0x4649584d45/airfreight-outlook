@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportaciones-2025",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Exportaciones enero 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/73a15747-1754-4573-9ed0-aa284f76c2a1/download/exportaciones-enero-2025.rar",
+        "size": 5924084,
+        "created": "2025-02-27T18:19:17.137012",
+        "last_modified": "2025-02-27T18:19:17.105292"
+      },
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/a7bb6dd9-9d56-4f6a-b619-b0b563d624da/download/descripcion-y-estructura-de-datos-.xlsx",
+        "size": 20223,
+        "created": "2025-09-30T20:41:54.848331",
+        "last_modified": "2025-09-30T20:41:54.765933"
+      },
+      {
+        "name": "Exportaciones febrero 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/cfb6b94c-b4e9-47c7-8b98-9229dd3405ea/download/exportaciones-febrero-2025.rar",
+        "size": 4796107,
+        "created": "2025-03-31T14:01:36.213083",
+        "last_modified": "2025-03-31T14:01:36.164787"
+      },
+      {
+        "name": "Exportaciones marzo 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/f6f3facb-5547-4373-98e8-112987a263f9/download/exportaciones-marzo-2025.rar",
+        "size": 4999756,
+        "created": "2025-04-29T04:58:25.905736",
+        "last_modified": "2025-04-29T04:58:25.854021"
+      },
+      {
+        "name": "Exportaciones abril 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/48e4b01f-9a56-4f50-ab88-cda3c8679063/download/exportaciones-abril-2025.rar",
+        "size": 5433846,
+        "created": "2025-05-29T16:47:58.879007",
+        "last_modified": "2025-05-29T16:47:58.821617"
+      },
+      {
+        "name": "Exportaciones mayo 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/36a8587e-1288-4692-9b9e-760141f7a31a/download/exportaciones-mayo-2025.rar",
+        "size": 4705433,
+        "created": "2025-06-30T03:19:38.997761",
+        "last_modified": "2025-06-30T03:19:38.919950"
+      },
+      {
+        "name": "Exportaciones junio 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/03419e74-32a0-48a5-98dd-23355c732404/download/exportaciones-junio-2025.rar",
+        "size": 4448238,
+        "created": "2025-07-30T21:23:11.365887",
+        "last_modified": "2025-07-30T21:23:11.283479"
+      },
+      {
+        "name": "Exportaciones julio 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/3b5486c5-62cc-4e85-8580-b5c6f5d9de30/download/exportaciones-julio-2025.rar",
+        "size": 5247758,
+        "created": "2025-08-29T00:33:50.859408",
+        "last_modified": "2025-08-29T02:08:45.586407"
+      },
+      {
+        "name": "Exportaciones agosto 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/0df0736a-9295-4f6a-9a39-332feabc0db0/download/exportaciones-agosto-2025.rar",
+        "size": 4461831,
+        "created": "2025-09-30T20:30:06.201934",
+        "last_modified": "2025-09-30T21:06:41.044842"
+      },
+      {
+        "name": "Exportaciones septiembre 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/619418bf-ef7c-4b73-8852-e20c9cfd7f79/download/exportaciones-septiembre-2025.rar",
+        "size": 4593017,
+        "created": "2025-10-30T17:21:50.611949",
+        "last_modified": "2025-10-30T17:21:50.522407"
+      },
+      {
+        "name": "Exportaciones octubre 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/69463c61-37f1-45f9-aa82-733477aa0828/download/exportaciones-octubre-2025.rar",
+        "size": 4942766,
+        "created": "2025-11-28T14:36:22.384195",
+        "last_modified": "2025-11-28T14:36:22.285612"
+      },
+      {
+        "name": "Exportaciones noviembre 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/b5250579-1388-426f-9402-4605c8511942/download/exportaciones-noviembre-2025.rar",
+        "size": 4687117,
+        "created": "2025-12-30T15:27:00.684887",
+        "last_modified": "2025-12-30T15:27:00.585934"
+      },
+      {
+        "name": "Exportaciones diciembre 2025",
+        "url": "https://datos.gob.cl/dataset/072e1681-3c67-4f13-87fa-1af7c44cbb53/resource/8c96911e-3abb-4aa5-955d-f25a1301fa7d/download/exportaciones-diciembre-2025.rar",
+        "size": 5331547,
+        "created": "2026-01-29T10:30:11.873409",
+        "last_modified": "2026-01-29T10:30:11.766927"
+      }
+    ]
+  }
+}

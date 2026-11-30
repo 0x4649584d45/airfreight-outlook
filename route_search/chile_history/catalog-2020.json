@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2020",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/d40ec392-b762-44f0-bd42-3846d940a5a0/download/descripcion-y-estructura-de-datos-dus.xlsx",
+        "size": null,
+        "created": "2020-02-27T11:43:56.292529",
+        "last_modified": "2020-02-27T14:43:56.184380"
+      },
+      {
+        "name": "Exportaciones Enero 2020 ",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/9b6a2be1-07f3-43ef-90ba-77fa887386bf/download/exportaciones-enero-2020.rar",
+        "size": null,
+        "created": "2020-02-27T11:40:30.836089",
+        "last_modified": "2020-02-27T14:40:30.733565"
+      },
+      {
+        "name": "Exportaciones Febrero 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/6527fa5a-e3b6-4507-95ec-5b6a0e9d8c72/download/exportaciones-febrero-de-2020.rar",
+        "size": null,
+        "created": "2020-04-01T12:53:37.909996",
+        "last_modified": "2020-04-01T15:53:37.801486"
+      },
+      {
+        "name": "Exportaciones Marzo 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/1e6edac2-7bd0-4687-aa0b-50d42bf2cce3/download/exportaciones-marzo-2020.rar",
+        "size": null,
+        "created": "2020-04-29T18:30:59.234093",
+        "last_modified": "2020-04-29T21:30:59.143689"
+      },
+      {
+        "name": "Exportaciones Abril 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/e5b90c40-08a6-4e65-85c8-49e47e005407/download/exportaciones-abril-2020.rar",
+        "size": null,
+        "created": "2020-05-28T23:59:48.059224",
+        "last_modified": "2020-05-29T02:59:47.966577"
+      },
+      {
+        "name": "Exportaciones Mayo 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/374f754c-e860-43d5-aa26-fe20eb8e11a7/download/exportaciones-mayo-2020.rar",
+        "size": null,
+        "created": "2020-06-30T12:00:00.763151",
+        "last_modified": "2020-06-30T15:00:00.600423"
+      },
+      {
+        "name": "Exportaciones Junio 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/bcffe3ae-91a9-4e48-bad0-65f2543b5770/download/exportaciones-junio-2020.rar",
+        "size": null,
+        "created": "2020-07-30T20:25:53.933080",
+        "last_modified": "2020-07-30T23:25:53.553396"
+      },
+      {
+        "name": "Exportaciones Julio 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/967a2c09-2319-49aa-b2b4-63115e2fba93/download/exportaciones-julio-2020.rar",
+        "size": null,
+        "created": "2020-08-28T11:43:56.858295",
+        "last_modified": "2020-08-28T14:43:56.728632"
+      },
+      {
+        "name": "Exportaciones Agosto 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/a71c8a54-0f59-4997-96b5-97b57c0f0fec/download/exportaciones-agosto-2020.rar",
+        "size": null,
+        "created": "2020-09-29T17:55:49.085826",
+        "last_modified": "2020-09-29T20:55:48.901956"
+      },
+      {
+        "name": "Exportaciones Septiembre 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/d2f26c40-3b98-4b9f-a420-071c6489b63e/download/exportaciones-septiembre-2020.rar",
+        "size": null,
+        "created": "2020-10-30T13:06:52.260210",
+        "last_modified": "2020-10-30T16:06:52.130365"
+      },
+      {
+        "name": "Exportaciones Octubre 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/dde3bfc0-daa7-4b42-8d2b-170360aecc68/download/exportaciones-octubre-2020.rar",
+        "size": 4675019,
+        "created": "2020-12-04T20:39:57.992680",
+        "last_modified": "2020-12-04T20:39:57.837307"
+      },
+      {
+        "name": "Exportaciones Noviembre 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/7ab18b7e-289f-4be4-b5ab-046dcc2accb7/download/exportaciones-noviembre-2020.rar",
+        "size": 4811345,
+        "created": "2020-12-31T01:02:00.344260",
+        "last_modified": "2020-12-31T01:02:00.240055"
+      },
+      {
+        "name": "Exportaciones Diciembre 2020",
+        "url": "https://datos.gob.cl/dataset/8ffb8730-8408-4db1-8217-c0fa2a955cff/resource/bc1ce114-7224-4069-925c-b2a5746751cf/download/exportaciones-diciembre-2020.rar",
+        "size": 5104825,
+        "created": "2021-01-29T00:36:12.417919",
+        "last_modified": "2021-01-29T00:36:12.295570"
+      }
+    ]
+  }
+}

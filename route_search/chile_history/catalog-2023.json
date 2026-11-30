@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2023",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/9ed0eb0a-5125-4681-bbea-dc8948038bbe/download/descripcion-y-estructura-de-datos-.xlsx",
+        "size": 20223,
+        "created": "2023-02-20T18:00:06.935051",
+        "last_modified": "2023-02-20T19:58:31.793322"
+      },
+      {
+        "name": "Exportaciones enero 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/6cb7d55a-9fa9-485c-b9ca-b8ae3df5ddb2/download/exportaciones-enero-2023.rar",
+        "size": 5017931,
+        "created": "2023-02-25T13:52:36.470118",
+        "last_modified": "2023-02-25T13:52:36.378242"
+      },
+      {
+        "name": "Exportaciones febrero 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/97290a1f-d867-4b86-a1b3-d992060725a5/download/exportaciones-febrero-2023.rar",
+        "size": 4565513,
+        "created": "2023-03-29T19:40:28.328490",
+        "last_modified": "2023-03-29T19:40:28.235986"
+      },
+      {
+        "name": "Exportaciones marzo 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/8e8aaf27-c556-4897-ab8c-02c50e6b6c25/download/exportaciones-marzo-2023.rar",
+        "size": 5225807,
+        "created": "2023-04-27T02:46:41.534970",
+        "last_modified": "2023-04-27T02:46:41.447626"
+      },
+      {
+        "name": "Exportaciones abril 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/b7f6799d-960f-412f-9498-1df4ea0e7f80/download/exportaciones-abril-2023.rar",
+        "size": 4368792,
+        "created": "2023-05-30T19:23:51.309787",
+        "last_modified": "2023-05-30T19:23:51.198637"
+      },
+      {
+        "name": "Exportaciones mayo 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/cd86a30a-b05b-414c-aae7-95d57b2ab95c/download/exportaciones-mayo-2023.rar",
+        "size": 4720861,
+        "created": "2023-06-29T14:08:31.501693",
+        "last_modified": "2023-06-29T14:08:31.344922"
+      },
+      {
+        "name": "Exportaciones junio 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/99217c2c-b083-41ae-9772-a9f73ebfba2f/download/exportaciones-junio-2023.rar",
+        "size": 4339582,
+        "created": "2023-07-27T22:02:51.520550",
+        "last_modified": "2023-07-27T22:02:51.390320"
+      },
+      {
+        "name": "Exportaciones julio 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/641b1bbc-125e-462c-87d5-c6813db183c0/download/exportaciones-julio-2023.rar",
+        "size": 4501360,
+        "created": "2023-08-30T20:01:58.674318",
+        "last_modified": "2023-08-30T20:01:58.564955"
+      },
+      {
+        "name": "Exportaciones agosto 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/7e8c89b9-2c96-4b3a-aade-f27c765aa9f1/download/exportaciones-agosto-2023.rar",
+        "size": 4793110,
+        "created": "2023-09-28T13:22:35.887263",
+        "last_modified": "2023-09-28T13:22:35.771688"
+      },
+      {
+        "name": "Exportaciones septiembre 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/3daad476-7604-448c-90e0-647b807d5182/download/exportaciones-septiembre-2023.rar",
+        "size": 3951923,
+        "created": "2023-10-30T17:57:11.001836",
+        "last_modified": "2023-10-30T17:57:10.853122"
+      },
+      {
+        "name": "Exportaciones octubre 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/001a4750-080e-4907-938a-1847061e852a/download/exportaciones-octubre-2023.rar",
+        "size": 4502174,
+        "created": "2023-11-30T13:12:36.621742",
+        "last_modified": "2023-11-30T13:12:36.429834"
+      },
+      {
+        "name": "Exportaciones noviembre 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/cc868184-6dfa-4c3a-a401-4abd757a8b6c/download/exportaciones-noviembre-2023.rar",
+        "size": 4580028,
+        "created": "2023-12-28T18:55:24.821764",
+        "last_modified": "2023-12-28T18:55:24.691547"
+      },
+      {
+        "name": "Exportaciones Diciembre 2023",
+        "url": "https://datos.gob.cl/dataset/d4f8a96f-c555-4f68-b0a9-261dbd34292d/resource/eca52cb7-093a-4b1e-bcf2-0439eb14f7c2/download/exportaciones-diciembre-2023.rar",
+        "size": 4371820,
+        "created": "2024-01-23T22:12:09.119858",
+        "last_modified": "2024-01-23T22:12:08.989003"
+      }
+    ]
+  }
+}

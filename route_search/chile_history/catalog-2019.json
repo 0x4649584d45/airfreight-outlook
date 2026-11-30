@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2019",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/fa55b682-01b1-4a9b-a2c4-14e6fa82ebbb/download/descripcion-y-estructura-de-datos-dus.xlsx",
+        "size": null,
+        "created": "2019-05-23T11:51:11.311299",
+        "last_modified": "2019-05-23T14:51:11.191317"
+      },
+      {
+        "name": "Exportaciones Enero 2019",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/3c4e301d-fed4-43bc-aeec-4b0a1c8ace08/download/enero-2019exportaciones-.rar",
+        "size": null,
+        "created": "2019-03-01T15:02:03.162443",
+        "last_modified": "2019-03-01T18:02:03.053320"
+      },
+      {
+        "name": "Exportaciones Febrero 2019",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/5c2fd1e8-3ab6-48e0-ac33-6248bf1a7795/download/exportacionesfebrero2019.rar",
+        "size": null,
+        "created": "2019-03-29T16:19:15.548095",
+        "last_modified": "2019-03-29T19:19:15.439855"
+      },
+      {
+        "name": "Exportaciones Marzo 2019",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/0710364a-fbcf-43b0-8ff4-5aab7dab43a6/download/exportaciones-marzo-2019.rar",
+        "size": null,
+        "created": "2019-04-30T13:23:12.167356",
+        "last_modified": "2019-04-30T16:23:11.979695"
+      },
+      {
+        "name": "Exportaciones Abril 2019",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/5f9b3ec1-fcb3-4009-91c5-551087cb1029/download/exportaciones-abril-2019.rar",
+        "size": null,
+        "created": "2019-05-31T14:16:58.639062",
+        "last_modified": "2019-05-31T17:16:58.521034"
+      },
+      {
+        "name": "Exportaciones Mayo 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/a0a1b8dc-c9f9-4d09-b5dd-5b211cc14682/download/exportaciones-mayo-2019.rar",
+        "size": null,
+        "created": "2019-06-28T11:48:16.309867",
+        "last_modified": "2019-06-28T14:48:16.188856"
+      },
+      {
+        "name": "Exportaciones Junio 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/66cf285c-0381-4f76-8650-025adfeb7f81/download/exportaciones-junio-2019.rar",
+        "size": null,
+        "created": "2019-07-31T12:08:48.795866",
+        "last_modified": "2019-07-31T15:08:48.678393"
+      },
+      {
+        "name": "Exportaciones Julio 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/0ebc3ed5-108d-42d6-a645-04132eafb6c7/download/exportaciones-julio-2019.rar",
+        "size": null,
+        "created": "2019-08-30T10:48:56.654282",
+        "last_modified": "2019-08-30T13:48:56.517760"
+      },
+      {
+        "name": "Exportaciones Agosto 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/8072d831-3d89-4c06-be45-552aa6130f50/download/exportaciones-agosto-2019.rar",
+        "size": null,
+        "created": "2019-09-30T14:55:04.913123",
+        "last_modified": "2019-09-30T17:55:04.773013"
+      },
+      {
+        "name": "Exportaciones Septiembre 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/8ee1784e-c9a0-448e-8f64-f53b074a630d/download/exportaciones-septiembre-2019.rar",
+        "size": null,
+        "created": "2019-10-30T09:11:31.450417",
+        "last_modified": "2019-10-30T12:11:31.318776"
+      },
+      {
+        "name": "Exportaciones Octubre 2019 ",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/83583170-b30d-418d-861d-6fd31b412a33/download/exportaciones-octubre-2019.rar",
+        "size": null,
+        "created": "2019-11-28T15:52:45.536154",
+        "last_modified": "2019-11-28T18:52:45.402955"
+      },
+      {
+        "name": "Exportaciones Noviembre 2019",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/c98ad688-6e1b-4002-9b3d-e9ae5b8bcd72/download/exportaciones-noviembre-2019.rar",
+        "size": null,
+        "created": "2019-12-26T23:32:23.818055",
+        "last_modified": "2019-12-27T02:32:23.658074"
+      },
+      {
+        "name": "Exportaciones Diciembre 2019.",
+        "url": "https://datos.gob.cl/dataset/5ad4924c-f9bf-45f9-80a9-4abd7c6f6c73/resource/7a326b54-99e5-4f7f-9127-48d574aa78ea/download/exportaciones-diciembre-2019.rar",
+        "size": null,
+        "created": "2020-01-29T10:59:02.165052",
+        "last_modified": "2020-01-29T13:59:02.011645"
+      }
+    ]
+  }
+}

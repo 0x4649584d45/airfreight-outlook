@@ -1,0 +1,27 @@
+{
+  "version": "forward-direction-v1",
+  "fixed_on": "2026-11-10",
+  "design_status": "Retrospective protocol fixed before this implementation's evaluation; earlier related experiments and public outcomes existed. This is not a prospectively registered or untouched holdout.",
+  "target": "BLS EIUIC1312: Asia inbound air freight price index, 2000=100; regional proxy for Asia inbound US, distinct from a China-US quote",
+  "decision": "Every calendar month's 10th Shanghai morning, forecast the NEXT calendar month's index relative to the latest observed month available. Date-only US releases must be strictly earlier than the decision date. Use the frozen archived reading for each observation, not a fully reconstructed latest revised vintage.",
+  "classes": {"down": "change < -2%", "flat": "-2% <= change <= 2%", "up": "change > 2%"},
+  "test_target_start": "2024-10",
+  "test_target_end": "2026-09",
+  "selection_target_start": "2018-01",
+  "selection_target_end": "2023-12",
+  "selection_cutoff": "2024-09-09",
+  "candidate_order_for_accuracy_ties": ["seasonal_median", "causal_majority", "flat", "momentum"],
+  "selection": "Choose highest accuracy on common training-selection targets, whose outcomes are released by selection_cutoff. No test-window selection or tuning. Refit chosen rule causally as each forecast is issued.",
+  "models": {
+    "seasonal_median": "Median percentage return to the same target calendar month, at the same base-to-target calendar gap, among observations in the prior 10 calendar years whose target and base values are available at issue time; at least 5 pairs, else causal_majority.",
+    "causal_majority": "Most common class among prior target-to-base percentage returns at the current calendar gap, for targets in the preceding 120 months, with both values released by issue time. Ties prefer flat, then up, then down.",
+    "flat": "Always flat; predicted index equals latest available base.",
+    "momentum": "Latest 3-calendar-month geometric trend, extrapolated from latest available base over the target gap; fallback to flat when either endpoint is unavailable. No clipping or fitted parameter."
+  },
+  "interval": "Central empirical 80% interval: 10th/90th percentiles of prior percentage return minus selected model forecast percentage return, from last 120 matured historical decision records. At least 24 records. Every error must have target and base released by current issue date.",
+  "missing_targets": "Keep missing target months as gaps; never interpolate target or base values. Compare all four models only on the same available targets.",
+  "december_2025_exception": "December 2025 value 190 is the prior-month reading archived on 2026-03-05, not an authenticated first print. The December release was February 10 2026 in US morning (after Shanghai morning cutoff); no same-day value is used. Report a sensitivity excluding the December 2025 scored target.",
+  "availability": "Verified release dates where supplied. For earlier mirror observations, assume availability at end of second following month, explicitly a conservative simulation convention; this need not equal first publication and cannot establish a vintage-correct historical replay.",
+  "latest_as_of": "2026-11-10",
+  "limits": "Frozen public values may be revised; historical first-published vintages are unavailable. Broad regional proxy, small test sample, release-calendar assumptions, and prior outcome exposure limit claims about live China-US directional skill."
+}

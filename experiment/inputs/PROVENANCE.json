@@ -1,0 +1,19 @@
+{
+  "frozen_on": "2026-11-10",
+  "series": "EIUIC1312",
+  "publisher": "US Bureau of Labor Statistics",
+  "unit": "2000=100",
+  "copied_from": "../transpacific-airfreight/data (local public-data snapshot, unchanged input copies)",
+  "sha256": {
+    "bls_releases.csv": "db75f2aa0ffee47af9eac43d545f4fb6e7ca00d171837b28b29d062e8dd795b5",
+    "external.csv": "6434b893920e71b15737bd6f68365f1d4ca68184e8a6bc21acf6226637f9757f",
+    "ORIGINAL_FACTORS.md": "12295243660ecb673428063f4cf9a4bee2492e159b0e53107787e93e32fd3212",
+    "verified_early_releases.csv": "09968a58588cb2cf3fec2077daaaa76ac0e5fca2d27aae0fb84c9a10b51525d3"
+  },
+  "external_csv": "Only asia_inbound_index is read. Original revised DBnomics BLS mirror observations through 2025-01; all other fields unused.",
+  "bls_releases_csv": "Official archive readings and archived-version publication dates from source project. December 2025 =190 is explicitly a prior-month archived revision dated 2026-03-05.",
+  "verified_early_releases_csv": "Added independently checked first-release Table 10, Inbound Air Freight / Asia readings for July 2024 to January 2025. Each row has exact archive URL. These values override revised mirror for evaluation/base observations.",
+  "official_archive": "https://www.bls.gov/bls/news-release/ximpim.htm",
+  "december_2025_release_notice": "https://www.bls.gov/news.release/archives/ximpim_02102026.pdf",
+  "pit_limit": "Date gates preserve copied version availability; full revision history and early exact release calendar are not reconstructed."
+}

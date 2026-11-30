@@ -1,0 +1,14 @@
+{
+  "spec_id": "PVG-LAX-direct-general-500plus-fuel-security",
+  "source_url": "https://goodhope86.com/yunfei/zmair2021.html",
+  "recorded_at": "2026-11-30T17:34:00+08:00",
+  "decision_cutoff": "2026-11-30T10:00+08:00",
+  "in_time_for_decision": false,
+  "planned_departure_week": "2026-12-14",
+  "source_published_on": "2026-04-15",
+  "quoted_valid_until": null,
+  "quoted_departure_week": null,
+  "disposition": "scope_mismatch",
+  "note": "浦东直飞洛杉矶+500栏45元/kg，页面发布日来自文章元数据；未列这档的自然出运周、买方身份或完整附费。",
+  "evidence_sha256": "14e648bcec19792c44aadefccd03ab9b94b9ebfac23b7b58ba63945e3f967a58"
+}

@@ -1,0 +1,165 @@
+{
+  "review_date": "2026-11-30",
+  "spec_id": "PVG-LAX-direct-general-500plus-fuel-security",
+  "currency_unit": "CNY per chargeable kg",
+  "target_definition": "Same supplier and purchase product for forwarder; direct general air freight, PVG to LAX, +500 kg, airport to airport, including fuel and security, excluding destination clearance and delivery. Target is departure week.",
+  "candidates": [
+    {
+      "id": "HOPE-DIRECT-500",
+      "issuer": "好望角国际物流",
+      "period": "网页称每周更新，该行未注明哪个出运周",
+      "published_on": "2026-04-15",
+      "publication_basis": "文章JSON-LD自报，同一字段亦写为修改日；不是该报价的独立首版凭证。",
+      "kind": "agent_public_rate",
+      "role": "一级货代向网站访问者展示，未说明表内单价为签约货代向其采购的确定报价",
+      "missing": "该行出运周和当时版本未知，未确认货代买方、含费范围及可执行性。",
+      "url": "https://goodhope86.com/yunfei/zmair2021.html",
+      "sha256": "14e648bcec19792c44aadefccd03ab9b94b9ebfac23b7b58ba63945e3f967a58"
+    },
+    {
+      "id": "HOPE-JAN-500",
+      "issuer": "好望角国际物流",
+      "period": "2026-01-10至01-17表内价格所属区间",
+      "published_on": "2026-04-15",
+      "publication_basis": "文章JSON-LD自报，不能提前到表中一月。",
+      "kind": "agent_public_rate",
+      "role": "一级货代对外价格说明，采购对手身份未列",
+      "missing": "表的区间跨两个自然周且没有明确以出运日为准；不早于决策的逐期版本、附费和货代买方未证。",
+      "url": "https://goodhope86.com/yunfei/air2021.html",
+      "sha256": "0e97ddf50f9244167642b3b73311f6499f1a3c2e2c50558a6ba3890be2e73106"
+    },
+    {
+      "id": "CK-BSA",
+      "issuer": "中国货运航空",
+      "period": "协议2025-01-01至12-31；正式征询2024-11-28",
+      "kind": "annual_bsa_guidance",
+      "role": "承运人向符合合同条件的客户征询，包括已签代理销售协议的C类",
+      "missing": "年度包板征询指导价，非500+普货即期成交，无逐出运周标值；征询日不是官网首发日。",
+      "url": "https://www.ckair.com/files/1732696670479.pdf",
+      "sha256": "26bcea071087b7ce7bed66f7369947982be664bdc5489ed1ab42d3342c91b593"
+    },
+    {
+      "id": "GUSC-JUL",
+      "issuer": "意通达",
+      "period": "2026-07，原图第1–4周",
+      "published_on": "2026-08-17",
+      "kind": "booking_disclosure",
+      "role": "货代自述订舱，未区分图中各票为采购、卖出还是对货主参考",
+      "missing": "图的重量档、费用、计费重、自然出运周及买方角色不全；表的范围不能移植到原图。",
+      "url": "https://www.globalunited.com.cn/news_view.asp?id=33",
+      "sha256": "adebcd9bc5c96e627b09ad3c37a2598d958505b8b6a41acc42f6852c61ba4e08"
+    },
+    {
+      "id": "GUSC-AUG",
+      "issuer": "意通达",
+      "period": "2026-08，原图第1–4周",
+      "published_on": "2026-09-22",
+      "kind": "booking_disclosure",
+      "role": "货代自述订舱，采购角色未明",
+      "missing": "始发机场、重量档、费用、自然出运周和逐周首发均未给出。",
+      "url": "https://www.globalunited.com.cn/news_view.asp?id=53",
+      "sha256": "f69f13b09e73f296858f33a813d1cea314cb5d820c90bb14924c6dc3f2fd3b85"
+    },
+    {
+      "id": "GUSC-AUG31",
+      "issuer": "意通达",
+      "period": "2026-08-31至09-06 市场周",
+      "context_week": "2026-08-31",
+      "kind": "market_commentary",
+      "role": "货代自述市场观点",
+      "missing": "没有该周符合目标口径的浦东直飞洛杉矶买价。不把市场周视为某票实际出运周。",
+      "url": "https://www.globalunited.com.cn/En/news_view.asp?id=54",
+      "sha256": "dd69a94ffa92b666126bbad2a8108e1b0c47405fb440e62c08e98c0cc5f51217"
+    },
+    {
+      "id": "GUSC-SEP",
+      "issuer": "意通达",
+      "period": "2026-09，原图第4周",
+      "published_on": "2026-10-28",
+      "kind": "booking_disclosure",
+      "role": "未区分采购或销售",
+      "missing": "始发机场、直转、重量、费项、自然出运周不完整。",
+      "url": "https://www.globalunited.com.cn/news_view.asp?id=71",
+      "sha256": "93169da7287458a43c3df85b0337108a95d14f04cce99af6868c237fe2b8c713"
+    },
+    {
+      "id": "FR-20251020",
+      "issuer": "Freight Right",
+      "period": "week of 2025-10-20",
+      "context_week": "2025-10-20",
+      "published_on": "2025-10-24",
+      "kind": "relative_market_rate",
+      "role": "货代行业简报",
+      "missing": "未标重量和费用，非可归到确定出运周的买价。",
+      "url": "https://www.freightright.com/news/tariff-fears-send-china-us-air-freight-rates-soaring-past-750kg",
+      "sha256": "4005b488a765aa83a427abaa01b668f13c2b69f503466233b16a37fa17f3bda3"
+    },
+    {
+      "id": "FR-20260119",
+      "issuer": "Freight Right",
+      "period": "week of 2026-01-19",
+      "context_week": "2026-01-19",
+      "published_on": "2026-01-23",
+      "kind": "dense_minimum",
+      "role": "货代行业简报",
+      "missing": "高密度例子并非该机场对500+普货采购周均价。",
+      "url": "https://www.freightright.com/news/tariff-fears-and-tepid-demand-why-the-transpacific-mini-peak-never-arrived-tfx-update-wk-january-19-2026",
+      "sha256": "3b33291c176204e127f7181a21767ee0a2cf5c8e70e13b2c719c175393469042"
+    },
+    {
+      "id": "FR-20261102",
+      "issuer": "Freight Right",
+      "period": "week of 2026-11-02",
+      "context_week": "2026-11-02",
+      "published_on": "2026-11-04",
+      "kind": "city_market_rate",
+      "role": "货代行业简报，非向本项目提供舱位买价",
+      "missing": "未说明具体机场、重量档、直转及附费；报道周不是出运周。",
+      "url": "https://www.freightright.com/news/china-to-us-ocean-rates-rollover-stable-capacity-vs-holiday-deadline-pressures-tfx-update-wk-november-2-2026",
+      "sha256": "ee1a743f5bea2960960eaa0552c4febd33508fb2264c4452d037f735358ac1e4"
+    },
+    {
+      "id": "DDP-NOV",
+      "issuer": "DDPLINK",
+      "period": "2026-11月中旬",
+      "published_on": "2026-11-17",
+      "kind": "shipper_sell_estimate",
+      "role": "服务商面向托运方的参考费",
+      "missing": "非采购价，非单一机场间费用，无可归属出运周。",
+      "url": "https://ddplink.com/blog/air-shipping-from-china-to-usa/",
+      "sha256": "a9877e5e3465690008d406b39042d17831b7bb62519b08f9a46bcb466cee56b2"
+    },
+    {
+      "id": "WARP-NOV",
+      "issuer": "Warp",
+      "period": "2026-11-26报价截取",
+      "capture_on_reported": "2026-11-26",
+      "valid_until": "2026-11-29",
+      "kind": "shipper_sell_quote",
+      "role": "货主侧门到门报价",
+      "missing": "非采购，航空分项不是独立500+买价；报价截取日及失效日非出运日期。",
+      "url": "https://www.wearewarp.com/air/shanghai-to-los-angeles",
+      "sha256": "7af88db9010007bc90d7b3ff28cdc6d702182dfd6458829d29d6feb6b6a7bf80"
+    },
+    {
+      "id": "RS-NOV",
+      "issuer": "Rateseek",
+      "period": "更新于2026-11",
+      "kind": "monthly_indication",
+      "role": "公开市场参考，不证实货代可作为买方订得该价",
+      "missing": "仅有更新月份，未证实直飞、具体出运周、费率分母或货代买方身份。",
+      "url": "https://www.rateseek.cn/en/air",
+      "sha256": "5738563fcf3fdbb314ff7496aabdde386047585f6188ddea14cf9855d57f29a4"
+    },
+    {
+      "id": "CK-TARIFF",
+      "issuer": "中国货运航空",
+      "period": "价目表无有效期",
+      "kind": "carrier_tariff",
+      "role": "承运人价目表，买方和成交角色未指明",
+      "missing": "无可核验首发日、出运周、附费及适用价型，不当作采购实值。",
+      "url": "https://www.ckair.com/files/1668388149701.pdf",
+      "sha256": "81ca12b3464077669df4d8daf2127919b1c4b5cd400c54132be050ee3d1e7d7d"
+    }
+  ]
+}

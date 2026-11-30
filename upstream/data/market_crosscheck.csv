@@ -1,0 +1,4 @@
+month,source_url,sha256,schott_air_weight_kg,independent_air_weight_kg,schott_minus_independent_kg
+2015-12,https://raw.githubusercontent.com/ruhl0029/us-import-data/main/2015/2015-12.csv,73bf27412158f3f97dc613218a3ad144fcdde3a26e61a143146dce722e7d4081,100348715,100397898,-49183
+2019-01,https://raw.githubusercontent.com/ruhl0029/us-import-data/main/2019/2019-01.csv,e049374e9967ce0a861ddb173ecffcf2f2a29e70d9690df72f86a46b879c81f8,94483129,94483129,0
+2020-06,https://raw.githubusercontent.com/ruhl0029/us-import-data/main/2020/2020-06.csv,ed4f619cf8420d89c2a06bcc5803749ad9711f7bc807c40bb971af00ea32cb54,123515052,123515052,0

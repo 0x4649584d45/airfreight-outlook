@@ -1,0 +1,17 @@
+{
+  "protocol": "hkg-us-monthly-yield-magnitude-2026-11-30",
+  "series": "WorldACD:Hong-Kong-to-USA:monthly-actual-yield-including-charges:USD/kg",
+  "issue": "2026-11-30",
+  "target_period": "2026-12",
+  "baseline_period": "2026-10",
+  "active_rule": "half_recent_change",
+  "active_rule_description": "latest + 0.5 * (latest - prior). One half of the last observed one-month absolute change is carried forward ONCE across the whole two-observation-month horizon. Shrinkage coefficient chosen for illustration, not estimated from test errors.",
+  "comparators": [
+    "flat",
+    "full_recent_change"
+  ],
+  "one_historical_rehearsal": "Previously published Jan 2026 illustration; chosen with actual Feb 2026 already known. Descriptive errors; no estimate of typical error, no interval.",
+  "data_boundary": "Use previously cited, isolated, attributed facts. No systematic extraction of commercial sample reports. New history must have documented research-use permission.",
+  "licensed_evaluation": "Evaluate fixed candidates including optional additive prior-year seasonal change, at each month end using only records published BEFORE issue day; base month=previous calendar month, target=next calendar month, first available target release for scoring. Missing base pairs omit issue. Compute per-rule and pairwise common-sample MAE; calibrated interval only in separate future testing.",
+  "scoring": "First verified December 2026 WorldACD Hong Kong to USA monthly yield inclusive of charges, USD/chargeable kg. Evaluate frozen forecasts by absolute error; signed error = point minus actual. Earliest 2027-01-01."
+}

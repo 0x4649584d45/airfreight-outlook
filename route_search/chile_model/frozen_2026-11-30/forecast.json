@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-11-30",
+  "target": "2026-12",
+  "latest_known_month": "2026-09",
+  "latest_known_on": "2026-10-30",
+  "known_count": 93,
+  "training_count": 88,
+  "gap_calendar_months": 3,
+  "mean3_months": [
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "mean3_input_prices": [
+    1.835212,
+    1.802686,
+    2.007832
+  ],
+  "prices": {
+    "last": 2.007832,
+    "mean3": 1.88191,
+    "year_ago": 1.902006,
+    "ridge": 1.9867379289482372,
+    "ridge_cohort": 1.9546517056162254
+  },
+  "ridge_fit": {
+    "feature_order": [
+      "intercept",
+      "last_vs_mean3_log",
+      "month_sin",
+      "month_cos"
+    ],
+    "standardized_coefficients": [
+      0.010406110172927314,
+      0.0229042701539586,
+      -0.054703763703425355,
+      -0.007718300420408964
+    ],
+    "training_feature_means": [
+      0.00045649593594334443,
+      -0.0098411977702777,
+      -0.036727850086010025
+    ],
+    "training_feature_sds": [
+      0.09606555273071728,
+      0.7009853233511519,
+      0.7121613527149496
+    ],
+    "forecast_log_components": [
+      0.010406110172927314,
+      0.0153334387111834,
+      0.03825120213094215,
+      -0.009783907526448922
+    ],
+    "forecast_log_adjustment": 0.05420684348860394
+  },
+  "exploratory_cohort_fit": {
+    "feature_order": [
+      "intercept",
+      "last_vs_mean3_log",
+      "month_sin",
+      "month_cos",
+      "unit_weight_log_deviation",
+      "largest_freight_share_deviation"
+    ],
+    "standardized_coefficients": [
+      0.010406110172927314,
+      0.02199196202697351,
+      -0.051356817415259375,
+      -0.006597396605322899,
+      0.015906317809344282,
+      -0.015961915657680625
+    ],
+    "training_feature_means": [
+      0.00045649593594334443,
+      -0.0098411977702777,
+      -0.036727850086010025,
+      -0.03238316791448332,
+      0.0028208712121212125
+    ],
+    "training_feature_sds": [
+      0.09606555273071728,
+      0.7009853233511519,
+      0.7121613527149496,
+      0.12714956353311313,
+      0.021192220865525437
+    ],
+    "forecast_log_components": [
+      0.010406110172927314,
+      0.014722687062830935,
+      0.03591087469599406,
+      -0.00836302226991666,
+      -0.007260954825082094,
+      -0.00749089151924094
+    ],
+    "forecast_log_adjustment": 0.03792480331751262
+  },
+  "selected": "mean3",
+  "unit": "USD per gross kg",
+  "series": "Chile DUS, Santiago to Miami unloading, DDP/USD",
+  "target_metric": "sum of declared freight divided by sum of gross kg",
+  "change_reference": "latest published price before as_of; not a change against previous calendar month",
+  "predicted_change_pct": {
+    "last": 0.0,
+    "mean3": -6.2715406468270345,
+    "year_ago": -5.270660095067714,
+    "ridge": -1.0505894443241681,
+    "ridge_cohort": -2.648642634631515
+  },
+  "absolute_change_usd_per_gross_kg": {
+    "last": 0.0,
+    "mean3": -0.1259220000000001,
+    "year_ago": -0.10582599999999998,
+    "ridge": -0.021094071051762864,
+    "ridge_cohort": -0.053180294383774696
+  },
+  "visible_rows_sha256": "3c407f1a305136d9ebfd4ee2aa09b8b8e8cb6db2cba989d07bb7406dc2f176b9",
+  "source_file_sha256": "e4b9d0c520d9eecd166402619b798981f6f69bc78122e5b9cb6e5698dd556fa5",
+  "protocol_sha256": "ed4fd0bd5ae2f84bacba2c763a403d8a22f74b72e82d7c57f65406b08e1df5c5",
+  "cohort_protocol_sha256": "4e58e73f8019841eb422c68f29bf63295964f22c58e99c886f51638e7914f18b",
+  "score_status": "pending"
+}

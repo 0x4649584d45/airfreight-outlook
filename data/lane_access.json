@@ -1,0 +1,73 @@
+{
+  "as_of": "2026-11-23",
+  "scope": "货代经营层；始发机场至美国的周度一般货物综合价格",
+  "routes": [
+    {
+      "code": "BAI84",
+      "origin_airport": "PVG",
+      "destination": "USA",
+      "unit": "USD/kg",
+      "frequency": "weekly",
+      "comparable_weeks_acquired": 0,
+      "first_week": null,
+      "last_week": null,
+      "missing_weeks": null,
+      "licensed_training_history": false,
+      "licensed_public_outputs": false,
+      "decision": "weekly_study_pending_history",
+      "observation_note": "意通达自有订舱：2026年7月下旬，浦东→洛杉矶直飞、500kg+，37–44元/kg。单家货代、单一目的机场的区间，仅作范围和产品示例。",
+      "observation_url": "https://globalunited.com.cn/news_view.asp?id=33",
+      "observation_publication_date": null
+    },
+    {
+      "code": "BAI34",
+      "origin_airport": "HKG",
+      "destination": "USA",
+      "unit": "USD/kg",
+      "frequency": "weekly",
+      "comparable_weeks_acquired": 0,
+      "first_week": null,
+      "last_week": null,
+      "missing_weeks": null,
+      "licensed_training_history": false,
+      "licensed_public_outputs": false,
+      "decision": "weekly_study_pending_history",
+      "observation_note": "TAC 2026-11-05 公布：10-30 香港→美国西岸 BAI Spot 为56.99港元/kg。日度即期、美国西岸，用于复核这一细分市场。",
+      "observation_url": "https://www.tacindex.com/air-freight-rates-costs-latest-november-2026/",
+      "observation_publication_date": "2026-11-05"
+    }
+  ],
+  "null_semantics": "缺少所需周序列时，其首末周、缺周数和逐期首次可见时刻不可知；0 指本项目实有的可比周值数量，非供应商没有历史。许可字段为本项目现有授权情况。",
+  "monthly_fallback": {
+    "series": "WorldACD:Hong-Kong-to-USA:monthly-actual-yield-including-charges:USD/kg",
+    "geography": "Hong Kong to USA (publisher wording)",
+    "measure": "Actual yield including charges",
+    "source": "https://www.worldacd.com/wp-content/uploads/2026/11/WorldACD-Air-Cargo-Market-Data-Oct26.pdf",
+    "landing": "https://www.worldacd.com/trends/yields-rates/",
+    "published": "2026-11-18",
+    "page": 1,
+    "observations": [
+      {
+        "period": "2026-09",
+        "usd_per_kg": 6.73
+      },
+      {
+        "period": "2026-10",
+        "usd_per_kg": 7.15
+      }
+    ],
+    "usage": "已印出的同口径样本、可事前登记比较；尚未确认连续历史或派生结果再分发许可。",
+    "training_history_obtained": false
+  },
+  "registered_china_monthly_call": {
+    "issue": "2026-11-10",
+    "period": "2026-11",
+    "source": "https://www.worldacd.com/trend-reports/weekly/worldacd-weekly-air-cargo-trends-2026-week-44/",
+    "status": "pending_month_close_as_of_2026-11-23"
+  },
+  "methodology": "https://www.balticexchange.com/content/dam/balticexchange/consumer/documents/Baltic%20Air%20Freight%20Guide%20v1.5%20.pdf",
+  "catalog": "https://www.balticexchange.com/en/data-services/market-information0/air-freight-services.html",
+  "data_policy": "https://www.balticexchange.com/en/site-services/data-policy.html",
+  "non_display_policy": "https://www.balticexchange.com/en/data-services/Non-Display.html",
+  "archive_access_route": "https://www.balticexchange.com/en/news-and-events/news/member-news/2026/Baltic-Exchange-to-decommission-XML-feeds-and-transition-to-Baltic-Market-Data-API.html"
+}

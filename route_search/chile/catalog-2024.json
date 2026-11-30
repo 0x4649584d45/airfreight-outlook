@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportaciones-2024",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/df0c8f70-7582-481c-82d6-07d958ebb299/download/descripcion-y-estructura-de-datos-.xlsx",
+        "size": 20223,
+        "created": "2024-02-19T11:49:55.943755",
+        "last_modified": "2024-02-19T11:49:55.851136"
+      },
+      {
+        "name": "Exportaciones enero 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/118906a7-a117-4aa0-829a-a7a9633e3acd/download/exportaciones-enero-2024.rar",
+        "size": 5831969,
+        "created": "2024-02-19T11:12:06.634543",
+        "last_modified": "2024-02-19T11:12:06.546557"
+      },
+      {
+        "name": "Exportaciones febrero 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/0e6a49ba-be6e-4b2c-8e4e-948c43c730ad/download/exportaciones-febrero-2024.rar",
+        "size": 4729412,
+        "created": "2024-03-27T14:18:07.265552",
+        "last_modified": "2024-03-27T14:18:07.174678"
+      },
+      {
+        "name": "Exportaciones marzo 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/16564df2-4fcf-425b-8bb2-ca77bb84244c/download/exportaciones-marzo-2024.rar",
+        "size": 4604855,
+        "created": "2024-04-29T22:27:59.346328",
+        "last_modified": "2024-04-29T22:27:59.260853"
+      },
+      {
+        "name": "Exportaciones abril 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/37bc765f-5a90-4766-8613-18741bd65e87/download/exportaciones-abril-2024.rar",
+        "size": 5137887,
+        "created": "2024-05-30T18:36:35.594151",
+        "last_modified": "2024-05-30T18:36:35.504258"
+      },
+      {
+        "name": "Exportaciones mayo 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/53a4b5d7-d273-43bf-817f-7ef955efe0b2/download/exportaciones-mayo-2024.rar",
+        "size": 4767887,
+        "created": "2024-06-27T19:27:59.353009",
+        "last_modified": "2024-06-27T19:27:59.237814"
+      },
+      {
+        "name": "Exportaciones junio 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/0ddc96e1-558a-46a9-a804-4a2bf41554db/download/exportaciones-junio-2024.rar",
+        "size": 4174617,
+        "created": "2024-07-30T19:02:32.163198",
+        "last_modified": "2024-07-30T19:02:32.021294"
+      },
+      {
+        "name": "Exportaciones julio 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/b97eef91-6859-4f46-970d-e22995253f38/download/exportaciones-julio-2024.rar",
+        "size": 5303642,
+        "created": "2024-08-30T13:18:08.947035",
+        "last_modified": "2024-08-30T13:18:08.699473"
+      },
+      {
+        "name": "Exportaciones agosto 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/70f45b1c-59d2-4866-9050-4b86240a2701/download/exportaciones-agosto-2024.rar",
+        "size": 4707497,
+        "created": "2024-10-05T01:34:57.993098",
+        "last_modified": "2024-10-08T17:12:17.633238"
+      },
+      {
+        "name": "Exportaciones septiembre 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/819e3da1-0b18-4ed2-8660-60ba54bb4ced/download/exportaciones-septiembre-2024.rar",
+        "size": 4268487,
+        "created": "2024-10-29T17:11:40.318153",
+        "last_modified": "2024-10-29T17:11:40.245104"
+      },
+      {
+        "name": "Exportaciones octubre 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/754440f9-f46f-427d-94c2-85a6e7728c21/download/exportaciones-octubre-2024.rar",
+        "size": 4695723,
+        "created": "2024-11-29T11:21:38.928482",
+        "last_modified": "2024-11-29T11:21:38.865660"
+      },
+      {
+        "name": "Exportaciones noviembre 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/7c32050c-2fdd-45ef-b676-77ef8f1272e8/download/exportaciones-noviembre-2024.rar",
+        "size": 4366922,
+        "created": "2024-12-30T18:29:39.505871",
+        "last_modified": "2024-12-30T18:29:39.439295"
+      },
+      {
+        "name": "Exportaciones Diciembre 2024",
+        "url": "https://datos.gob.cl/dataset/1545f888-3490-466b-b815-60a0cd02ad23/resource/6ceb52da-9b4c-4efa-84e0-a45c334d8e80/download/exportaciones-diciembre-2024.rar",
+        "size": 5142070,
+        "created": "2025-01-31T13:25:06.605941",
+        "last_modified": "2025-01-31T13:25:06.520814"
+      }
+    ]
+  }
+}

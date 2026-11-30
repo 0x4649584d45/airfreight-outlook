@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中美空运经营展望</title><link href="/app.css" rel="stylesheet"><script src="/app.js" defer></script></head>
+<body><header><div class="shell brand"><span aria-hidden="true" class="mark">↗</span><strong>中美空运经营展望</strong><span id="clock"></span></div></header>
+<main class="shell"><h1>空运市场与舱位决策</h1>
+<p class="source-list"><a href="/lock-card.html">上海 → 洛杉矶：提前两周锁舱</a></p>
+<nav aria-label="工作视图"><button type="button" id="marketTab" aria-pressed="true">市场展望</button><button type="button" id="researchTab" aria-pressed="false">历史策略对照</button></nav>
+<p id="load" role="status">正在读取本地研究记录…</p>
+<div id="controls" hidden><div class="controls">
+<label id="routeLabel">市场范围<select id="route"><option value="CN">中国 → 美国</option><option value="PVG">上海浦东 → 美国</option><option value="HKG">香港 → 美国</option></select></label>
+<label id="horizonLabel">判断期限<select id="horizon"><option value="month">当月均价</option><option value="2w">未来 2 周</option><option value="4w">未来 4 周</option></select></label>
+<label>经营情景<select id="scenario"><option value="committed">已承诺交付</option><option value="uncertain">增量需求不确定</option></select></label>
+<label id="riskLabel" hidden>成本取舍<select id="risk"><option value="0">只看平均成本</option><option value="0.5">均值与最贵三月各半</option><option value="1">只看最贵三月</option></select></label>
+</div></div>
+<div id="content" aria-live="polite"></div>
+<p class="source-list"><a href="/route-study.html">上海样本与智利预测</a></p>
+<noscript>交互视图需要开启 JavaScript。<a href="/outlook/">阅读 11 月 10 日简报</a>。</noscript>
+</main></body></html>

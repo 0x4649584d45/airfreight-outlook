@@ -1,0 +1,1188 @@
+{
+  "version": "decision-replay-v1",
+  "unit": "USD/gross-kg",
+  "cost_denominator": "actually shipped gross kg",
+  "scope": "中国原产货物空运入美海关运保杂费代理；每月历史经验情景，非航线买价或获利记录。",
+  "period": {
+    "start": "2023-03",
+    "end": "2025-02",
+    "n": 24
+  },
+  "signal": {
+    "model": "ridge_mix",
+    "horizon": "next calendar month",
+    "price_type": "customs charges per gross kilogram",
+    "premium_pct": 3,
+    "inputs_sha256": "1d6889f83b0227c815d9254eb5eaa4027209a12eb7355b95c1e2eb4162f5f161"
+  },
+  "scenarios": [
+    {
+      "id": "committed",
+      "name": "承诺货量全数兑现",
+      "description": "每月计划与实际均为 1 毛重公斤。",
+      "planned_kg": 1,
+      "realized_kg": 1,
+      "premium_pct": 3,
+      "strategies": [
+        {
+          "id": "spot",
+          "name": "临近出运采购",
+          "mean_cost": 3.5400113897291665,
+          "tail_cost": 3.8859674041333334,
+          "tail_n": 3,
+          "mean_lock_share": 0.0,
+          "worst_month": "2024-02",
+          "tail_months": [
+            "2024-02",
+            "2024-09",
+            "2024-12"
+          ]
+        },
+        {
+          "id": "fixed",
+          "name": "固定保障 50%",
+          "mean_cost": 3.6092710017026666,
+          "tail_cost": 3.8610991293693337,
+          "tail_n": 3,
+          "mean_lock_share": 0.5,
+          "worst_month": "2024-02",
+          "tail_months": [
+            "2024-02",
+            "2024-05",
+            "2024-12"
+          ]
+        },
+        {
+          "id": "signal",
+          "name": "按信号保障 25% 或 75%",
+          "mean_cost": 3.565959312882104,
+          "tail_cost": 3.8362957853515005,
+          "tail_n": 3,
+          "mean_lock_share": 0.4583333333333333,
+          "worst_month": "2024-02",
+          "tail_months": [
+            "2024-02",
+            "2024-12",
+            "2024-11"
+          ]
+        }
+      ],
+      "value": {
+        "vs_fixed_mean": 0.043311688820562466,
+        "vs_fixed_tail": 0.02480334401783324,
+        "fee_ceiling_vs_fixed": 0.043311688820562466,
+        "vs_spot_mean": -0.02594792315293759,
+        "vs_spot_tail": 0.049671618781832905,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      },
+      "risk_preferences": [
+        {
+          "tail_weight": 0,
+          "best_strategy": "spot",
+          "gain_vs_best_simple": -0.02594792315293759,
+          "fee_ceiling": 0
+        },
+        {
+          "tail_weight": 0.5,
+          "best_strategy": "signal",
+          "gain_vs_best_simple": 0.011861847814447657,
+          "fee_ceiling": 0.011861847814447657
+        },
+        {
+          "tail_weight": 1,
+          "best_strategy": "signal",
+          "gain_vs_best_simple": 0.02480334401783324,
+          "fee_ceiling": 0.02480334401783324
+        }
+      ],
+      "matched_share_diagnostic": {
+        "constant_share": 0.4583333333333333,
+        "mean_cost": 3.603499367371542,
+        "mean_advantage_over_constant": 0.03754005448943776
+      },
+      "months": [
+        {
+          "origin_as_of": "2023-02-28",
+          "target": "2023-03",
+          "base_month": "2022-12",
+          "base_release": "2023-02-07",
+          "base_release_basis": "reported_calendar",
+          "base": 4.0743219547,
+          "forecast": 3.9257575516894283,
+          "actual": 3.3764443411,
+          "actual_release": "2023-05-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.196551613341001,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.3764443411,
+            "fixed": 3.7864979772205003,
+            "signal": 3.58147115916025
+          }
+        },
+        {
+          "origin_as_of": "2023-03-31",
+          "target": "2023-04",
+          "base_month": "2023-01",
+          "base_release": "2023-03-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.9629616959,
+          "forecast": 3.7068739785471743,
+          "actual": 3.3032225766,
+          "actual_release": "2023-06-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.081850546777,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.3032225766,
+            "fixed": 3.6925365616884998,
+            "signal": 3.49787956914425
+          }
+        },
+        {
+          "origin_as_of": "2023-04-30",
+          "target": "2023-05",
+          "base_month": "2023-02",
+          "base_release": "2023-04-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3235824928,
+          "forecast": 3.3310375104676306,
+          "actual": 3.2501702652,
+          "actual_release": "2023-07-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.423289967584,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.2501702652,
+            "fixed": 3.3367301163920002,
+            "signal": 3.2934501907960003
+          }
+        },
+        {
+          "origin_as_of": "2023-05-31",
+          "target": "2023-06",
+          "base_month": "2023-03",
+          "base_release": "2023-05-04",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3764443411,
+          "forecast": 3.361210304408747,
+          "actual": 3.2486995039,
+          "actual_release": "2023-08-08",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.477737671333,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.2486995039,
+            "fixed": 3.3632185876165,
+            "signal": 3.30595904575825
+          }
+        },
+        {
+          "origin_as_of": "2023-06-30",
+          "target": "2023-07",
+          "base_month": "2023-04",
+          "base_release": "2023-06-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3032225766,
+          "forecast": 3.3741791243536663,
+          "actual": 3.132496742,
+          "actual_release": "2023-09-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.4023192538980003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.132496742,
+            "fixed": 3.2674079979490003,
+            "signal": 3.1999523699744996
+          }
+        },
+        {
+          "origin_as_of": "2023-07-31",
+          "target": "2023-08",
+          "base_month": "2023-05",
+          "base_release": "2023-07-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.2501702652,
+          "forecast": 3.460771794759179,
+          "actual": 3.0366797762,
+          "actual_release": "2023-10-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.347675373156,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.0366797762,
+            "fixed": 3.1921775746780003,
+            "signal": 3.2699264739169998
+          }
+        },
+        {
+          "origin_as_of": "2023-08-31",
+          "target": "2023-09",
+          "base_month": "2023-06",
+          "base_release": "2023-08-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.2486995039,
+          "forecast": 3.5394676313610947,
+          "actual": 3.5106148379,
+          "actual_release": "2023-11-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.3461604890170005,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5106148379,
+            "fixed": 3.4283876634585004,
+            "signal": 3.3872740762377505
+          }
+        },
+        {
+          "origin_as_of": "2023-09-30",
+          "target": "2023-10",
+          "base_month": "2023-07",
+          "base_release": "2023-09-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.132496742,
+          "forecast": 3.4094640669465583,
+          "actual": 3.6272204391,
+          "actual_release": "2023-12-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.22647164426,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6272204391,
+            "fixed": 3.42684604168,
+            "signal": 3.32665884297
+          }
+        },
+        {
+          "origin_as_of": "2023-10-31",
+          "target": "2023-11",
+          "base_month": "2023-08",
+          "base_release": "2023-10-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.0366797762,
+          "forecast": 3.3117051657795264,
+          "actual": 3.5585139381,
+          "actual_release": "2024-01-09",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.1277801694860004,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5585139381,
+            "fixed": 3.3431470537930004,
+            "signal": 3.2354636116395
+          }
+        },
+        {
+          "origin_as_of": "2023-11-30",
+          "target": "2023-12",
+          "base_month": "2023-09",
+          "base_release": "2023-11-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5106148379,
+          "forecast": 3.384674684977932,
+          "actual": 3.6314732578,
+          "actual_release": "2024-02-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.615933283037,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6314732578,
+            "fixed": 3.6237032704185,
+            "signal": 3.6275882641092503
+          }
+        },
+        {
+          "origin_as_of": "2023-12-31",
+          "target": "2024-01",
+          "base_month": "2023-10",
+          "base_release": "2023-12-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6272204391,
+          "forecast": 3.334584823846668,
+          "actual": 3.628450807,
+          "actual_release": "2024-03-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7360370522729998,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.628450807,
+            "fixed": 3.6822439296365,
+            "signal": 3.65534736831825
+          }
+        },
+        {
+          "origin_as_of": "2024-01-31",
+          "target": "2024-02",
+          "base_month": "2023-11",
+          "base_release": "2024-01-09",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5585139381,
+          "forecast": 3.505860217116524,
+          "actual": 4.0702236633,
+          "actual_release": "2024-04-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.665269356243,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 4.0702236633,
+            "fixed": 3.8677465097715,
+            "signal": 3.96898508653575
+          }
+        },
+        {
+          "origin_as_of": "2024-02-29",
+          "target": "2024-03",
+          "base_month": "2023-12",
+          "base_release": "2024-02-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6314732578,
+          "forecast": 3.507588624013022,
+          "actual": 3.6990028278,
+          "actual_release": "2024-05-02",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.740417455534,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6990028278,
+            "fixed": 3.719710141667,
+            "signal": 3.7093564847335
+          }
+        },
+        {
+          "origin_as_of": "2024-03-31",
+          "target": "2024-04",
+          "base_month": "2024-01",
+          "base_release": "2024-03-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.628450807,
+          "forecast": 3.51933602560198,
+          "actual": 3.6321512486,
+          "actual_release": "2024-06-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7373043312100003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6321512486,
+            "fixed": 3.684727789905,
+            "signal": 3.6584395192525
+          }
+        },
+        {
+          "origin_as_of": "2024-04-30",
+          "target": "2024-05",
+          "base_month": "2024-02",
+          "base_release": "2024-04-04",
+          "base_release_basis": "reported_calendar",
+          "base": 4.0702236633,
+          "forecast": 3.9280208882651846,
+          "actual": 3.5353456864,
+          "actual_release": "2024-07-03",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.192330373199001,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.5353456864,
+            "fixed": 3.8638380297995,
+            "signal": 3.69959185809975
+          }
+        },
+        {
+          "origin_as_of": "2024-05-31",
+          "target": "2024-06",
+          "base_month": "2024-03",
+          "base_release": "2024-05-02",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6990028278,
+          "forecast": 3.8534552980124106,
+          "actual": 3.5521378996,
+          "actual_release": "2024-08-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.809972912634,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5521378996,
+            "fixed": 3.681055406117,
+            "signal": 3.7455141593755
+          }
+        },
+        {
+          "origin_as_of": "2024-06-30",
+          "target": "2024-07",
+          "base_month": "2024-04",
+          "base_release": "2024-06-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6321512486,
+          "forecast": 3.8837274272568907,
+          "actual": 3.6505615773,
+          "actual_release": "2024-09-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.741115786058,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6505615773,
+            "fixed": 3.695838681679,
+            "signal": 3.7184772338685
+          }
+        },
+        {
+          "origin_as_of": "2024-07-31",
+          "target": "2024-08",
+          "base_month": "2024-05",
+          "base_release": "2024-07-03",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5353456864,
+          "forecast": 3.931093537638139,
+          "actual": 3.6589265589,
+          "actual_release": "2024-10-08",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.641406056992,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6589265589,
+            "fixed": 3.650166307946,
+            "signal": 3.645786182469
+          }
+        },
+        {
+          "origin_as_of": "2024-08-31",
+          "target": "2024-09",
+          "base_month": "2024-06",
+          "base_release": "2024-08-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5521378996,
+          "forecast": 3.9622658352685507,
+          "actual": 3.8582382658,
+          "actual_release": "2024-11-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.658702036588,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.8582382658,
+            "fixed": 3.758470151194,
+            "signal": 3.7085860938910002
+          }
+        },
+        {
+          "origin_as_of": "2024-09-30",
+          "target": "2024-10",
+          "base_month": "2024-07",
+          "base_release": "2024-09-04",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6505615773,
+          "forecast": 3.9715110029468668,
+          "actual": 3.7006745842,
+          "actual_release": "2024-12-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.760078424619,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.7006745842,
+            "fixed": 3.7303765044095,
+            "signal": 3.74522746451425
+          }
+        },
+        {
+          "origin_as_of": "2024-10-31",
+          "target": "2024-11",
+          "base_month": "2024-08",
+          "base_release": "2024-10-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6589265589,
+          "forecast": 3.956730948723491,
+          "actual": 3.6912197474,
+          "actual_release": "2025-01-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7686943556670003,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6912197474,
+            "fixed": 3.7299570515335,
+            "signal": 3.7493257036002503
+          }
+        },
+        {
+          "origin_as_of": "2024-11-30",
+          "target": "2024-12",
+          "base_month": "2024-09",
+          "base_release": "2024-11-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.8582382658,
+          "forecast": 3.9176057219461926,
+          "actual": 3.7294402833,
+          "actual_release": "2025-02-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.973985413774,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.7294402833,
+            "fixed": 3.851712848537,
+            "signal": 3.7905765659185002
+          }
+        },
+        {
+          "origin_as_of": "2024-12-31",
+          "target": "2025-01",
+          "base_month": "2024-10",
+          "base_release": "2024-12-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.7006745842,
+          "forecast": 3.758288478499215,
+          "actual": 3.4537672907,
+          "actual_release": "2025-03-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.8116948217260003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.4537672907,
+            "fixed": 3.632731056213,
+            "signal": 3.5432491734565
+          }
+        },
+        {
+          "origin_as_of": "2025-01-31",
+          "target": "2025-02",
+          "base_month": "2024-11",
+          "base_release": "2025-01-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6912197474,
+          "forecast": 3.723911739862197,
+          "actual": 3.4245972353,
+          "actual_release": "2025-04-03",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.801956339822,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.4245972353,
+            "fixed": 3.613276787561,
+            "signal": 3.5189370114305
+          }
+        }
+      ]
+    },
+    {
+      "id": "uncertain",
+      "name": "增量货源仅兑现六成",
+      "description": "各策略均按 1 公斤计划，最终只有 0.60 公斤，已购未用舱位照付且无转售。",
+      "planned_kg": 1,
+      "realized_kg": 0.6,
+      "premium_pct": 3,
+      "strategies": [
+        {
+          "id": "spot",
+          "name": "临近出运采购",
+          "mean_cost": 3.5400113897291665,
+          "tail_cost": 3.8859674041333334,
+          "tail_n": 3,
+          "mean_lock_share": 0.0,
+          "worst_month": "2024-02",
+          "tail_months": [
+            "2024-02",
+            "2024-09",
+            "2024-12"
+          ]
+        },
+        {
+          "id": "fixed",
+          "name": "固定保障 50%",
+          "mean_cost": 3.655444076351667,
+          "tail_cost": 4.031593070593611,
+          "tail_n": 3,
+          "mean_lock_share": 0.5,
+          "worst_month": "2024-05",
+          "tail_months": [
+            "2024-05",
+            "2023-03",
+            "2023-04"
+          ]
+        },
+        {
+          "id": "signal",
+          "name": "按信号保障 25% 或 75%",
+          "mean_cost": 3.956641132739271,
+          "tail_cost": 4.724477372050001,
+          "tail_n": 3,
+          "mean_lock_share": 0.4583333333333333,
+          "worst_month": "2024-06",
+          "tail_months": [
+            "2024-06",
+            "2024-11",
+            "2024-10"
+          ]
+        }
+      ],
+      "value": {
+        "vs_fixed_mean": -0.3011970563876041,
+        "vs_fixed_tail": -0.6928843014563899,
+        "fee_ceiling_vs_fixed": 0,
+        "vs_spot_mean": -0.41662974301010447,
+        "vs_spot_tail": -0.8385099679166674,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      },
+      "risk_preferences": [
+        {
+          "tail_weight": 0,
+          "best_strategy": "spot",
+          "gain_vs_best_simple": -0.41662974301010447,
+          "fee_ceiling": 0
+        },
+        {
+          "tail_weight": 0.5,
+          "best_strategy": "spot",
+          "gain_vs_best_simple": -0.6275698554633857,
+          "fee_ceiling": 0
+        },
+        {
+          "tail_weight": 1,
+          "best_strategy": "spot",
+          "gain_vs_best_simple": -0.8385099679166674,
+          "fee_ceiling": 0
+        }
+      ],
+      "matched_share_diagnostic": {
+        "constant_share": 0.4583333333333333,
+        "mean_cost": 3.645824685799792,
+        "mean_advantage_over_constant": -0.3108164469394792
+      },
+      "months": [
+        {
+          "origin_as_of": "2023-02-28",
+          "target": "2023-03",
+          "base_month": "2022-12",
+          "base_release": "2023-02-07",
+          "base_release_basis": "reported_calendar",
+          "base": 4.0743219547,
+          "forecast": 3.9257575516894283,
+          "actual": 3.3764443411,
+          "actual_release": "2023-05-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.196551613341001,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.3764443411,
+            "fixed": 4.059867067967501,
+            "signal": 3.71815570453375
+          }
+        },
+        {
+          "origin_as_of": "2023-03-31",
+          "target": "2023-04",
+          "base_month": "2023-01",
+          "base_release": "2023-03-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.9629616959,
+          "forecast": 3.7068739785471743,
+          "actual": 3.3032225766,
+          "actual_release": "2023-06-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.081850546777,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.3032225766,
+            "fixed": 3.952079218414166,
+            "signal": 3.627650897507084
+          }
+        },
+        {
+          "origin_as_of": "2023-04-30",
+          "target": "2023-05",
+          "base_month": "2023-02",
+          "base_release": "2023-04-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3235824928,
+          "forecast": 3.3310375104676306,
+          "actual": 3.2501702652,
+          "actual_release": "2023-07-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.423289967584,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.2501702652,
+            "fixed": 3.3944366838533333,
+            "signal": 3.3223034745266666
+          }
+        },
+        {
+          "origin_as_of": "2023-05-31",
+          "target": "2023-06",
+          "base_month": "2023-03",
+          "base_release": "2023-05-04",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3764443411,
+          "forecast": 3.361210304408747,
+          "actual": 3.2486995039,
+          "actual_release": "2023-08-08",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.477737671333,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.2486995039,
+            "fixed": 3.4395646434275005,
+            "signal": 3.34413207366375
+          }
+        },
+        {
+          "origin_as_of": "2023-06-30",
+          "target": "2023-07",
+          "base_month": "2023-04",
+          "base_release": "2023-06-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.3032225766,
+          "forecast": 3.3741791243536663,
+          "actual": 3.132496742,
+          "actual_release": "2023-09-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.4023192538980003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.132496742,
+            "fixed": 3.3573488352483336,
+            "signal": 3.2449227886241667
+          }
+        },
+        {
+          "origin_as_of": "2023-07-31",
+          "target": "2023-08",
+          "base_month": "2023-05",
+          "base_release": "2023-07-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.2501702652,
+          "forecast": 3.460771794759179,
+          "actual": 3.0366797762,
+          "actual_release": "2023-10-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.347675373156,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.0366797762,
+            "fixed": 3.2958427736633333,
+            "signal": 4.184594216445
+          }
+        },
+        {
+          "origin_as_of": "2023-08-31",
+          "target": "2023-09",
+          "base_month": "2023-06",
+          "base_release": "2023-08-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.2486995039,
+          "forecast": 3.5394676313610947,
+          "actual": 3.5106148379,
+          "actual_release": "2023-11-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.3461604890170005,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5106148379,
+            "fixed": 3.3735695471641667,
+            "signal": 4.182700611271251
+          }
+        },
+        {
+          "origin_as_of": "2023-09-30",
+          "target": "2023-10",
+          "base_month": "2023-07",
+          "base_release": "2023-09-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.132496742,
+          "forecast": 3.4094640669465583,
+          "actual": 3.6272204391,
+          "actual_release": "2023-12-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.22647164426,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6272204391000002,
+            "fixed": 3.2932631100666665,
+            "signal": 4.033089555325001
+          }
+        },
+        {
+          "origin_as_of": "2023-10-31",
+          "target": "2023-11",
+          "base_month": "2023-08",
+          "base_release": "2023-10-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.0366797762,
+          "forecast": 3.3117051657795264,
+          "actual": 3.5585139381,
+          "actual_release": "2024-01-09",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.1277801694860004,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5585139381000004,
+            "fixed": 3.1995691309216667,
+            "signal": 3.9097252118575008
+          }
+        },
+        {
+          "origin_as_of": "2023-11-30",
+          "target": "2023-12",
+          "base_month": "2023-09",
+          "base_release": "2023-11-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5106148379,
+          "forecast": 3.384674684977932,
+          "actual": 3.6314732578,
+          "actual_release": "2024-02-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.615933283037,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6314732577999997,
+            "fixed": 3.6185232788308337,
+            "signal": 3.6249982683154167
+          }
+        },
+        {
+          "origin_as_of": "2023-12-31",
+          "target": "2024-01",
+          "base_month": "2023-10",
+          "base_release": "2023-12-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6272204391,
+          "forecast": 3.334584823846668,
+          "actual": 3.628450807,
+          "actual_release": "2024-03-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7360370522729998,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6284508070000006,
+            "fixed": 3.7181060113941666,
+            "signal": 3.6732784091970836
+          }
+        },
+        {
+          "origin_as_of": "2024-01-31",
+          "target": "2024-02",
+          "base_month": "2023-11",
+          "base_release": "2024-01-09",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5585139381,
+          "forecast": 3.505860217116524,
+          "actual": 4.0702236633,
+          "actual_release": "2024-04-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.665269356243,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 4.0702236633,
+            "fixed": 3.7327617407525002,
+            "signal": 3.9014927020262498
+          }
+        },
+        {
+          "origin_as_of": "2024-02-29",
+          "target": "2024-03",
+          "base_month": "2023-12",
+          "base_release": "2024-02-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6314732578,
+          "forecast": 3.507588624013022,
+          "actual": 3.6990028278,
+          "actual_release": "2024-05-02",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.740417455534,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6990028278,
+            "fixed": 3.7335150175783336,
+            "signal": 3.7162589226891662
+          }
+        },
+        {
+          "origin_as_of": "2024-03-31",
+          "target": "2024-04",
+          "base_month": "2024-01",
+          "base_release": "2024-03-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.628450807,
+          "forecast": 3.51933602560198,
+          "actual": 3.6321512486,
+          "actual_release": "2024-06-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7373043312100003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.6321512485999996,
+            "fixed": 3.7197788174416666,
+            "signal": 3.6759650330208333
+          }
+        },
+        {
+          "origin_as_of": "2024-04-30",
+          "target": "2024-05",
+          "base_month": "2024-02",
+          "base_release": "2024-04-04",
+          "base_release_basis": "reported_calendar",
+          "base": 4.0702236633,
+          "forecast": 3.9280208882651846,
+          "actual": 3.5353456864,
+          "actual_release": "2024-07-03",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 4.192330373199001,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.5353456864,
+            "fixed": 4.082832925399167,
+            "signal": 3.809089305899584
+          }
+        },
+        {
+          "origin_as_of": "2024-05-31",
+          "target": "2024-06",
+          "base_month": "2024-03",
+          "base_release": "2024-05-02",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6990028278,
+          "forecast": 3.8534552980124106,
+          "actual": 3.5521378996,
+          "actual_release": "2024-08-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.809972912634,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.5521378996000004,
+            "fixed": 3.767000410461667,
+            "signal": 4.7624661407925
+          }
+        },
+        {
+          "origin_as_of": "2024-06-30",
+          "target": "2024-07",
+          "base_month": "2024-04",
+          "base_release": "2024-06-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6321512486,
+          "forecast": 3.8837274272568907,
+          "actual": 3.6505615773,
+          "actual_release": "2024-09-04",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.741115786058,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6505615773,
+            "fixed": 3.726023417931667,
+            "signal": 4.676394732572501
+          }
+        },
+        {
+          "origin_as_of": "2024-07-31",
+          "target": "2024-08",
+          "base_month": "2024-05",
+          "base_release": "2024-07-03",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5353456864,
+          "forecast": 3.931093537638139,
+          "actual": 3.6589265589,
+          "actual_release": "2024-10-08",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.641406056992,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6589265588999997,
+            "fixed": 3.6443261406433334,
+            "signal": 4.55175757124
+          }
+        },
+        {
+          "origin_as_of": "2024-08-31",
+          "target": "2024-09",
+          "base_month": "2024-06",
+          "base_release": "2024-08-06",
+          "base_release_basis": "reported_calendar",
+          "base": 3.5521378996,
+          "forecast": 3.9622658352685507,
+          "actual": 3.8582382658,
+          "actual_release": "2024-11-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.658702036588,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.8582382658,
+            "fixed": 3.69195807479,
+            "signal": 4.573377545735
+          }
+        },
+        {
+          "origin_as_of": "2024-09-30",
+          "target": "2024-10",
+          "base_month": "2024-07",
+          "base_release": "2024-09-04",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6505615773,
+          "forecast": 3.9715110029468668,
+          "actual": 3.7006745842,
+          "actual_release": "2024-12-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.760078424619,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.7006745842000006,
+            "fixed": 3.750177784549167,
+            "signal": 4.70009803077375
+          }
+        },
+        {
+          "origin_as_of": "2024-10-31",
+          "target": "2024-11",
+          "base_month": "2024-08",
+          "base_release": "2024-10-08",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6589265589,
+          "forecast": 3.956730948723491,
+          "actual": 3.6912197474,
+          "actual_release": "2025-01-07",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.7686943556670003,
+          "signal_share": 0.75,
+          "costs": {
+            "spot": 3.6912197474000004,
+            "fixed": 3.7557819209558336,
+            "signal": 4.710867944583751
+          }
+        },
+        {
+          "origin_as_of": "2024-11-30",
+          "target": "2024-12",
+          "base_month": "2024-09",
+          "base_release": "2024-11-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.8582382658,
+          "forecast": 3.9176057219461926,
+          "actual": 3.7294402833,
+          "actual_release": "2025-02-05",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.973985413774,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.7294402833,
+            "fixed": 3.9332278920283335,
+            "signal": 3.8313340876641666
+          }
+        },
+        {
+          "origin_as_of": "2024-12-31",
+          "target": "2025-01",
+          "base_month": "2024-10",
+          "base_release": "2024-12-05",
+          "base_release_basis": "reported_calendar",
+          "base": 3.7006745842,
+          "forecast": 3.758288478499215,
+          "actual": 3.4537672907,
+          "actual_release": "2025-03-06",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.8116948217260003,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.4537672907,
+            "fixed": 3.752040233221667,
+            "signal": 3.6029037619608335
+          }
+        },
+        {
+          "origin_as_of": "2025-01-31",
+          "target": "2025-02",
+          "base_month": "2024-11",
+          "base_release": "2025-01-07",
+          "base_release_basis": "reported_calendar",
+          "base": 3.6912197474,
+          "forecast": 3.723911739862197,
+          "actual": 3.4245972353,
+          "actual_release": "2025-04-03",
+          "actual_release_basis": "reported_calendar",
+          "lock_quote": 3.801956339822,
+          "signal_share": 0.25,
+          "costs": {
+            "spot": 3.4245972353,
+            "fixed": 3.7390631557350003,
+            "signal": 3.5818301955175
+          }
+        }
+      ]
+    }
+  ],
+  "premium_sensitivity": [
+    {
+      "id": "committed",
+      "premium_pct": 0,
+      "value": {
+        "vs_fixed_mean": 0.019555840736458663,
+        "vs_fixed_tail": -0.013154229124999972,
+        "fee_ceiling_vs_fixed": 0.019555840736458663,
+        "vs_spot_mean": 0.0038670629427084435,
+        "vs_spot_tail": 0.06914892497499991,
+        "fee_ceiling_vs_spot": 0.0038670629427084435,
+        "fee_ceiling_vs_best_simple": 0.0038670629427084435
+      }
+    },
+    {
+      "id": "committed",
+      "premium_pct": 3,
+      "value": {
+        "vs_fixed_mean": 0.043311688820562466,
+        "vs_fixed_tail": 0.02480334401783324,
+        "fee_ceiling_vs_fixed": 0.043311688820562466,
+        "vs_spot_mean": -0.02594792315293759,
+        "vs_spot_tail": 0.049671618781832905,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      }
+    },
+    {
+      "id": "committed",
+      "premium_pct": 6,
+      "value": {
+        "vs_fixed_mean": 0.05628293789566641,
+        "vs_fixed_tail": 0.0336371446218342,
+        "fee_ceiling_vs_fixed": 0.05628293789566641,
+        "vs_spot_mean": -0.06654750825758349,
+        "vs_spot_tail": 0.001070540049833646,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      }
+    },
+    {
+      "id": "uncertain",
+      "premium_pct": 0,
+      "value": {
+        "vs_fixed_mean": -0.5177742179496527,
+        "vs_fixed_tail": -0.7601010227722225,
+        "fee_ceiling_vs_fixed": 0,
+        "vs_spot_mean": -0.5439221809392367,
+        "vs_spot_tail": -0.8048307949500004,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      }
+    },
+    {
+      "id": "uncertain",
+      "premium_pct": 3,
+      "value": {
+        "vs_fixed_mean": -0.3011970563876041,
+        "vs_fixed_tail": -0.6928843014563899,
+        "fee_ceiling_vs_fixed": 0,
+        "vs_spot_mean": -0.41662974301010447,
+        "vs_spot_tail": -0.8385099679166674,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      }
+    },
+    {
+      "id": "uncertain",
+      "premium_pct": 6,
+      "value": {
+        "vs_fixed_mean": -0.24257687147493057,
+        "vs_fixed_tail": -0.7000684300772226,
+        "fee_ceiling_vs_fixed": 0,
+        "vs_spot_mean": -0.4472942817303478,
+        "vs_spot_tail": -0.9465899908200002,
+        "fee_ceiling_vs_spot": 0,
+        "fee_ceiling_vs_best_simple": 0
+      }
+    }
+  ]
+}

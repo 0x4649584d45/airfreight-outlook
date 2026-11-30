@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>提前两周锁舱 · 上海浦东至洛杉矶</title>
+<link rel="stylesheet" href="/app.css"><link rel="stylesheet" href="/lock-card.css">
+<script src="/lock-card.js" defer></script></head><body>
+<header><div class="shell brand"><span class="mark" aria-hidden="true">↗</span><strong>中美空运经营展望</strong><a class="back" href="/">返回经营页</a></div></header>
+<main class="shell"><h1><span>上海浦东 → 洛杉矶：</span><span>提前两周锁舱</span></h1>
+<p class="scope">货代采购 · 直飞普货 · 500 kg+ 重量档 · 人民币/计费公斤。机场到机场，含燃油和安检，不含目的地清关、派送。</p>
+<div class="timing"><label for="decision">决策周一 <small>上海时间 10:00</small><input type="date" id="decision" autocomplete="off"></label>
+<div><span class="timelabel">提前 14 天锁定的出运周</span><strong id="week" aria-live="polite">—</strong></div></div>
+<div class="layout">
+<section class="card inputs" aria-labelledby="inputs-title"><h2 id="inputs-title">采购情景</h2>
+<div class="modes" aria-label="测算模式" role="group"><button type="button" id="localMode" aria-pressed="true">本机试算</button><button type="button" id="demoMode" aria-pressed="false">查看示例</button></div>
+<p id="modeNote"></p>
+<label for="qty">确定出运的计费重量 <small>kg，按同一重量档</small><input id="qty" type="number" inputmode="decimal" min="500" step="0.01" autocomplete="off"></label>
+<label for="waiting">目标周待购买价假设 <small>元/计费 kg</small><input id="waiting" type="number" inputmode="decimal" min="0.01" step="0.01" autocomplete="off"></label>
+<label for="offer"><span id="offerLabel">手头可执行的锁价（选填）</span> <small>元/计费 kg</small><input id="offer" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="没有可执行锁价时留空" autocomplete="off"></label>
+</section>
+<section class="hero comparison" aria-labelledby="resultTitle" aria-live="polite" aria-atomic="true">
+<p class="status" id="resultMode"></p><h2 id="resultTitle">同一批货的采购比较</h2>
+<p class="major" id="major">—</p><p id="outcome"></p>
+<p id="math"></p><div class="basis"><b id="marketStatus">上海两周采购价预测：待观测</b><p id="marketDetail">所选决策周没有已核实的登记预测，待购价由情景指定。</p><button type="button" id="adoptForecast" hidden>将当期预测用作待购价</button><a href="/route-study.html">查看上海订舱样本</a></div>
+</section></div>
+<p class="disclosure">假定货量全数出运，两种方案的出运周、费项及承运服务相同。临界价只比较运输费，未计缺舱或延误损失。输入仅在本页计算，刷新后清空自填值。</p>
+<template id="weeklyRecords">{}</template>
+<noscript>启用 JavaScript 后可在本机计算锁价差额。</noscript>
+</main></body></html>

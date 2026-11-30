@@ -1,0 +1,78 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2026",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/e0a25239-af2f-49be-afc3-44be524d6e4e/download/descripcion-y-estructura-de-datos-dus.xlsx",
+        "size": 20375,
+        "created": "2026-02-25T19:03:44.814329",
+        "last_modified": "2026-10-13T12:03:51.927523"
+      },
+      {
+        "name": "Exportaciones enero 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/e8075003-9f64-4e3a-aa7e-f689a7e056eb/download/exportaciones-enero-2026.rar",
+        "size": 5975773,
+        "created": "2026-02-26T01:49:49.408722",
+        "last_modified": "2026-02-26T01:49:49.379094"
+      },
+      {
+        "name": "Exportaciones febrero 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/4940087f-68b5-4bac-ae33-4ea5952119c4/download/exportaciones-febrero-2026.zip",
+        "size": 8312440,
+        "created": "2026-03-30T18:01:17.705946",
+        "last_modified": "2026-03-30T18:01:17.472192"
+      },
+      {
+        "name": "Exportaciones marzo 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/5183295b-2119-4117-91b0-77529ad30486/download/exportaciones-marzo-2026.rar",
+        "size": 5400523,
+        "created": "2026-04-30T21:14:38.303696",
+        "last_modified": "2026-04-30T21:14:38.262541"
+      },
+      {
+        "name": "Exportaciones abril 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/3555b797-3489-413d-b0ab-2947a6dad9ae/download/exportaciones-abril-2026.rar",
+        "size": 4949761,
+        "created": "2026-05-28T18:26:55.285698",
+        "last_modified": "2026-05-28T18:26:55.225733"
+      },
+      {
+        "name": "Exportaciones mayo 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/9db0007d-2129-43e5-8052-9a24ddff29b8/download/exportaciones-mayo-2026.rar",
+        "size": 4383796,
+        "created": "2026-06-26T01:38:31.454944",
+        "last_modified": "2026-06-26T01:38:31.404484"
+      },
+      {
+        "name": "Exportaciones junio 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/e18a8a63-6791-46db-872e-9fbbb7af86ac/download/exportaciones-junio-2026.rar",
+        "size": 4727481,
+        "created": "2026-07-30T16:58:26.818179",
+        "last_modified": "2026-07-30T16:58:26.745487"
+      },
+      {
+        "name": "Exportaciones julio 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/264b16c7-bcc7-4734-8844-9d6df5f01274/download/exportaciones-julio-2026.rar",
+        "size": 4818360,
+        "created": "2026-08-28T17:03:41.584688",
+        "last_modified": "2026-08-28T17:03:41.522244"
+      },
+      {
+        "name": "Exportaciones agosto 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/3fbb7981-b43b-4932-9a35-344693580ea2/download/exportaciones-agosto-2026.rar",
+        "size": 4559033,
+        "created": "2026-09-30T13:57:05.265454",
+        "last_modified": "2026-09-30T13:57:04.996133"
+      },
+      {
+        "name": "Exportaciones septiembre 2026",
+        "url": "https://datos.gob.cl/dataset/f6a643e7-a2e4-48e4-866e-732c7ceb51f3/resource/c55ebe46-88fa-4330-a277-51449a16224c/download/exportaciones-septiembre-2026.rar",
+        "size": 4958587,
+        "created": "2026-10-30T15:52:49.653843",
+        "last_modified": "2026-10-30T15:52:49.552082"
+      }
+    ]
+  }
+}

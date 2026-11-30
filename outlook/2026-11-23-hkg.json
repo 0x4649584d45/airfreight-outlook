@@ -1,0 +1,24 @@
+{
+  "id": "20261123-HKG-US-WACD-M12",
+  "issue": "2026-11-23",
+  "series": "WorldACD:Hong-Kong-to-USA:monthly-actual-yield-including-charges:USD/kg",
+  "baseline_period": "2026-10",
+  "baseline_usd_per_kg": "7.15",
+  "baseline_published": "2026-11-18",
+  "target_period": "2026-12",
+  "first_possible_resolution": "2027-01-01",
+  "band_pct": "2",
+  "call": "up",
+  "status_at_issue": "open",
+  "basis_unit": "USD/chargeable kg; actual yield including charges",
+  "method": "可前瞻评分的方向规则：用最新原始月报中同一市场最近两个月的含费收益判定动量；变动超 +2% 判涨、低于 -2% 判跌、其余判平。11 月 23 日可见 9 月 6.73、10 月 7.15，故登记 12 月相对 10 月上涨超过 2%。该目标跨两个观察月，11 月尚未发布；不等同于 12 月环比或某个航班的采购价。",
+  "reference_call": "flat",
+  "reference_method": "沿用10月已公布值7.15，方向恒平。与主规则在相同目标月共同评分。",
+  "why": "10月同航线收益高于9月；11月初亚太赴美价格上升但货量走弱，只作背景，未参与计算。单期方向、无概率承诺。",
+  "invalidation": "随后同线路收益回落、需求走弱或容量宽松会改变经营动作；原方向保留至核验。",
+  "resolution_rule": "使用 WorldACD 首个可核实的 2026年12月 Air Cargo Market Data 月报第1页 Hong Kong to USA 的 Dec '26 actual yield including charges，记录发布日期和原始 PDF。后续修订另记；若缺项保持待核验。",
+  "evidence": [
+    "https://www.worldacd.com/wp-content/uploads/2026/11/WorldACD-Air-Cargo-Market-Data-Oct26.pdf",
+    "https://www.worldacd.com/trend-reports/weekly/worldacd-weekly-air-cargo-trends-2026-week-45/"
+  ]
+}

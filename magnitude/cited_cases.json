@@ -1,0 +1,30 @@
+{
+  "scope": "Individual figures already attributed in docs/HKG_CASE.md. This is not a continuous price history.",
+  "cases": [
+    {
+      "name": "known_reversal",
+      "issue": "2026-01-23",
+      "baseline_period": "2025-12",
+      "previous_period": "2025-11",
+      "previous": "5.77",
+      "baseline": "6.15",
+      "available_on": "2026-01-20",
+      "source": "https://www.worldacd.com/wp-content/uploads/2026/01/WorldACD-Air-Cargo-Market-Data-Dec25.pdf",
+      "target_period": "2026-02",
+      "actual": "4.96",
+      "actual_published": "2026-03-20",
+      "actual_source": "https://www.worldacd.com/wp-content/uploads/2026/03/WorldACD-Air-Cargo-Market-Data-Feb26.pdf"
+    },
+    {
+      "name": "live",
+      "issue": "2026-11-30",
+      "previous_period": "2026-09",
+      "baseline_period": "2026-10",
+      "previous": "6.73",
+      "baseline": "7.15",
+      "available_on": "2026-11-18",
+      "source": "https://www.worldacd.com/wp-content/uploads/2026/11/WorldACD-Air-Cargo-Market-Data-Oct26.pdf",
+      "target_period": "2026-12"
+    }
+  ]
+}

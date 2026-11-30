@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.csv -text
+*.json -text
+experiment/inputs/* -text
+route_search/chile_model/PROTOCOL.md -text
+route_search/chile_model/COHORT_EXPERIMENT.md -text
+route_search/shanghai_experiment/PROTOCOL.md -text
+route_search/shanghai_experiment/*.py -text
+*.cmd text eol=crlf

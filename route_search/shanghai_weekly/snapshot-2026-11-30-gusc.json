@@ -1,0 +1,14 @@
+{
+  "spec_id": "PVG-LAX-direct-general-500plus-fuel-security",
+  "source_url": "https://www.globalunited.com.cn/news.asp?id=1",
+  "recorded_at": "2026-11-30T17:30:48+08:00",
+  "decision_cutoff": "2026-11-30T10:00+08:00",
+  "in_time_for_decision": false,
+  "planned_departure_week": "2026-12-14",
+  "source_published_on": null,
+  "quoted_valid_until": null,
+  "quoted_departure_week": null,
+  "disposition": "no_matching_listing",
+  "note": "公司栏目本页最新北美空运月报为9月；未见列明12月14–20日直接买价的记录。",
+  "evidence_sha256": "654f071a7cae201dd2537adfb66cc298f8114e88a2171a519377649109ee4450"
+}

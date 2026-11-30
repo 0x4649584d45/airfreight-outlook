@@ -1,0 +1,347 @@
+{
+  "scope": "BLS Asia inbound air freight index; 2000=100",
+  "n": 19,
+  "metrics": {
+    "last": {
+      "mae_index_points": 15.5,
+      "magnitude_mae_pp": 8.4089,
+      "mean_signed_error_points": -2.4789
+    },
+    "half": {
+      "mae_index_points": 17.8237,
+      "magnitude_mae_pp": 9.6296,
+      "mean_signed_error_points": -1.5921
+    },
+    "full": {
+      "mae_index_points": 21.1053,
+      "magnitude_mae_pp": 11.359,
+      "mean_signed_error_points": -0.7053
+    }
+  },
+  "gaps": [
+    {
+      "target": "2025-10",
+      "reason": "目标月无已核实首次发布值"
+    },
+    {
+      "target": "2025-11",
+      "reason": "基月迟于决策日发布"
+    },
+    {
+      "target": "2025-12",
+      "reason": "目标月无已核实首次发布值"
+    },
+    {
+      "target": "2026-01",
+      "reason": "基月迟于决策日发布"
+    },
+    {
+      "target": "2026-02",
+      "reason": "基月无首次发布档案"
+    },
+    {
+      "target": "2026-03",
+      "reason": "基月迟于决策日发布"
+    }
+  ],
+  "months": [
+    {
+      "target": "2024-10",
+      "decision_cutoff": "2024-09-30",
+      "base_month": "2024-08",
+      "source_published": "2024-09-13",
+      "base": 190.9,
+      "prior": 185.9,
+      "predictions": {
+        "last": 190.9,
+        "half": 193.4,
+        "full": 195.9
+      },
+      "actual": 218.8,
+      "actual_date": "2024-11-15"
+    },
+    {
+      "target": "2024-11",
+      "decision_cutoff": "2024-10-31",
+      "base_month": "2024-09",
+      "source_published": "2024-10-16",
+      "base": 197.6,
+      "prior": 186.3,
+      "predictions": {
+        "last": 197.6,
+        "half": 203.25,
+        "full": 208.9
+      },
+      "actual": 198.1,
+      "actual_date": "2024-12-13"
+    },
+    {
+      "target": "2024-12",
+      "decision_cutoff": "2024-11-30",
+      "base_month": "2024-10",
+      "source_published": "2024-11-15",
+      "base": 218.8,
+      "prior": 198.7,
+      "predictions": {
+        "last": 218.8,
+        "half": 228.85,
+        "full": 238.9
+      },
+      "actual": 203.8,
+      "actual_date": "2025-01-16"
+    },
+    {
+      "target": "2025-01",
+      "decision_cutoff": "2024-12-31",
+      "base_month": "2024-11",
+      "source_published": "2024-12-13",
+      "base": 198.1,
+      "prior": 210.1,
+      "predictions": {
+        "last": 198.1,
+        "half": 192.1,
+        "full": 186.1
+      },
+      "actual": 193.2,
+      "actual_date": "2025-02-14"
+    },
+    {
+      "target": "2025-02",
+      "decision_cutoff": "2025-01-31",
+      "base_month": "2024-12",
+      "source_published": "2025-01-16",
+      "base": 203.8,
+      "prior": 204.1,
+      "predictions": {
+        "last": 203.8,
+        "half": 203.65,
+        "full": 203.5
+      },
+      "actual": 166.3,
+      "actual_date": "2025-03-18"
+    },
+    {
+      "target": "2025-03",
+      "decision_cutoff": "2025-02-28",
+      "base_month": "2025-01",
+      "source_published": "2025-02-14",
+      "base": 193.2,
+      "prior": 202.5,
+      "predictions": {
+        "last": 193.2,
+        "half": 188.55,
+        "full": 183.9
+      },
+      "actual": 173.8,
+      "actual_date": "2025-04-15"
+    },
+    {
+      "target": "2025-04",
+      "decision_cutoff": "2025-03-31",
+      "base_month": "2025-02",
+      "source_published": "2025-03-18",
+      "base": 166.3,
+      "prior": 190.3,
+      "predictions": {
+        "last": 166.3,
+        "half": 154.3,
+        "full": 142.3
+      },
+      "actual": 179.4,
+      "actual_date": "2025-05-16"
+    },
+    {
+      "target": "2025-05",
+      "decision_cutoff": "2025-04-30",
+      "base_month": "2025-03",
+      "source_published": "2025-04-15",
+      "base": 173.8,
+      "prior": 167.1,
+      "predictions": {
+        "last": 173.8,
+        "half": 177.15,
+        "full": 180.5
+      },
+      "actual": 165.9,
+      "actual_date": "2025-06-17"
+    },
+    {
+      "target": "2025-06",
+      "decision_cutoff": "2025-05-31",
+      "base_month": "2025-04",
+      "source_published": "2025-05-16",
+      "base": 179.4,
+      "prior": 173.1,
+      "predictions": {
+        "last": 179.4,
+        "half": 182.55,
+        "full": 185.7
+      },
+      "actual": 175.7,
+      "actual_date": "2025-07-17"
+    },
+    {
+      "target": "2025-07",
+      "decision_cutoff": "2025-06-30",
+      "base_month": "2025-05",
+      "source_published": "2025-06-17",
+      "base": 165.9,
+      "prior": 177.6,
+      "predictions": {
+        "last": 165.9,
+        "half": 160.05,
+        "full": 154.2
+      },
+      "actual": 175.0,
+      "actual_date": "2025-08-15"
+    },
+    {
+      "target": "2025-08",
+      "decision_cutoff": "2025-07-31",
+      "base_month": "2025-06",
+      "source_published": "2025-07-17",
+      "base": 175.7,
+      "prior": 166.2,
+      "predictions": {
+        "last": 175.7,
+        "half": 180.45,
+        "full": 185.2
+      },
+      "actual": 179.4,
+      "actual_date": "2025-09-16"
+    },
+    {
+      "target": "2025-09",
+      "decision_cutoff": "2025-08-31",
+      "base_month": "2025-07",
+      "source_published": "2025-08-15",
+      "base": 175.0,
+      "prior": 173.6,
+      "predictions": {
+        "last": 175.0,
+        "half": 175.7,
+        "full": 176.4
+      },
+      "actual": 165.8,
+      "actual_date": "2025-12-03"
+    },
+    {
+      "target": "2026-04",
+      "decision_cutoff": "2026-03-31",
+      "base_month": "2026-02",
+      "source_published": "2026-03-25",
+      "base": 171.2,
+      "prior": 172.3,
+      "predictions": {
+        "last": 171.2,
+        "half": 170.65,
+        "full": 170.1
+      },
+      "actual": 179.5,
+      "actual_date": "2026-05-14"
+    },
+    {
+      "target": "2026-05",
+      "decision_cutoff": "2026-04-30",
+      "base_month": "2026-03",
+      "source_published": "2026-04-15",
+      "base": 160.8,
+      "prior": 170.9,
+      "predictions": {
+        "last": 160.8,
+        "half": 155.75,
+        "full": 150.7
+      },
+      "actual": 218.1,
+      "actual_date": "2026-06-16"
+    },
+    {
+      "target": "2026-06",
+      "decision_cutoff": "2026-05-31",
+      "base_month": "2026-04",
+      "source_published": "2026-05-14",
+      "base": 179.5,
+      "prior": 164.4,
+      "predictions": {
+        "last": 179.5,
+        "half": 187.05,
+        "full": 194.6
+      },
+      "actual": 213.4,
+      "actual_date": "2026-07-17"
+    },
+    {
+      "target": "2026-07",
+      "decision_cutoff": "2026-06-30",
+      "base_month": "2026-05",
+      "source_published": "2026-06-16",
+      "base": 218.1,
+      "prior": 179.9,
+      "predictions": {
+        "last": 218.1,
+        "half": 237.2,
+        "full": 256.3
+      },
+      "actual": 199.3,
+      "actual_date": "2026-08-18"
+    },
+    {
+      "target": "2026-08",
+      "decision_cutoff": "2026-07-31",
+      "base_month": "2026-06",
+      "source_published": "2026-07-17",
+      "base": 213.4,
+      "prior": 218.1,
+      "predictions": {
+        "last": 213.4,
+        "half": 211.05,
+        "full": 208.7
+      },
+      "actual": 206.1,
+      "actual_date": "2026-09-16"
+    },
+    {
+      "target": "2026-09",
+      "decision_cutoff": "2026-08-31",
+      "base_month": "2026-07",
+      "source_published": "2026-08-18",
+      "base": 199.3,
+      "prior": 211.5,
+      "predictions": {
+        "last": 199.3,
+        "half": 193.2,
+        "full": 187.1
+      },
+      "actual": 207.7,
+      "actual_date": "2026-10-16"
+    },
+    {
+      "target": "2026-10",
+      "decision_cutoff": "2026-09-30",
+      "base_month": "2026-08",
+      "source_published": "2026-09-16",
+      "base": 206.1,
+      "prior": 200.6,
+      "predictions": {
+        "last": 206.1,
+        "half": 208.85,
+        "full": 211.6
+      },
+      "actual": 214.7,
+      "actual_date": "2026-11-17"
+    }
+  ],
+  "next_region_example": {
+    "target": "2026-12",
+    "decision_cutoff": "2026-11-30",
+    "base_month": "2026-10",
+    "source_published": "2026-11-17",
+    "base": 214.7,
+    "prior": 203.3,
+    "predictions": {
+      "last": 214.7,
+      "half": 220.4,
+      "full": 226.1
+    }
+  }
+}

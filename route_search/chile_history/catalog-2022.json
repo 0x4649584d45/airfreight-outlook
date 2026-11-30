@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2022",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/ac8fc3ae-94e8-4d3c-8b3b-970f76d0b49f/download/descripcion-y-estructura-de-datos-dus.xlsx",
+        "size": 17221,
+        "created": "2022-02-26T01:36:44.016651",
+        "last_modified": "2022-02-26T18:24:35.533807"
+      },
+      {
+        "name": "Exportaciones Enero 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/75eb2ada-1969-40cb-8655-9237b2898daf/download/exportaciones-enero-2022.rar",
+        "size": 4835635,
+        "created": "2022-02-26T20:29:19.737837",
+        "last_modified": "2022-02-28T14:49:49.168452"
+      },
+      {
+        "name": "Exportaciones febrero 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/aa6113d5-2f6a-43d4-833e-de6093b02d0a/download/exportaciones-febrero-2022.rar",
+        "size": 4354787,
+        "created": "2022-03-31T21:53:03.467773",
+        "last_modified": "2022-03-31T21:53:03.315218"
+      },
+      {
+        "name": "Exportaciones marzo 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/3c09bfcb-a4fb-4e27-9f1d-8b6e2ebf24e3/download/exportaciones-marzo-2022.rar",
+        "size": 5031576,
+        "created": "2022-04-28T16:44:04.120197",
+        "last_modified": "2022-04-28T16:44:04.025316"
+      },
+      {
+        "name": "Exportaciones abril 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/e2ab7315-602b-42f3-bf52-980eeaecc9cf/download/exportaciones-abril-2022.rar",
+        "size": 4645384,
+        "created": "2022-05-30T19:02:44.299540",
+        "last_modified": "2022-05-30T19:02:44.218302"
+      },
+      {
+        "name": "Exportaciones mayo 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/d5c19024-597a-43eb-bda1-58229b4fae7d/download/exportaciones-mayo-2022.rar",
+        "size": 5313083,
+        "created": "2022-06-30T02:42:28.966787",
+        "last_modified": "2022-06-30T02:44:09.266900"
+      },
+      {
+        "name": "Exportaciones junio 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/5b629a44-9535-4e16-bbd7-20e7d711a18b/download/exportaciones-junio-2022.rar",
+        "size": 4727440,
+        "created": "2022-07-28T19:17:48.374283",
+        "last_modified": "2022-07-28T19:17:48.264149"
+      },
+      {
+        "name": "Exportaciones julio 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/5afb5966-8fe4-46dd-977e-2787e46af5e4/download/exportaciones-julio-2022.rar",
+        "size": 4683223,
+        "created": "2022-08-30T19:53:28.053361",
+        "last_modified": "2022-08-30T19:53:27.946900"
+      },
+      {
+        "name": "Exportaciones agosto 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/1ef3bc7a-cf24-40a5-bb05-672a75fe45bd/download/exportaciones-agosto-2022.rar",
+        "size": 5000722,
+        "created": "2022-09-29T18:11:07.657249",
+        "last_modified": "2022-09-29T18:11:07.545702"
+      },
+      {
+        "name": "Exportaciones septiembre 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/2b0f2a15-b176-4503-8b9c-0c991c6ca415/download/exportaciones-septiembre-2022.rar",
+        "size": 4407978,
+        "created": "2022-10-27T19:38:15.013672",
+        "last_modified": "2022-10-27T19:38:14.895658"
+      },
+      {
+        "name": "Exportaciones octubre 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/6d9a4700-0bcf-476f-aae4-359499733484/download/exportaciones-octubre-2022.rar",
+        "size": 4432572,
+        "created": "2022-11-29T19:14:54.531749",
+        "last_modified": "2022-11-29T19:14:54.394971"
+      },
+      {
+        "name": "Exportaciones noviembre 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/8d091ea6-a934-417a-9700-aa92a0155fd6/download/exportaciones-noviembre-2022.rar",
+        "size": 4354214,
+        "created": "2022-12-30T01:48:12.547229",
+        "last_modified": "2022-12-30T01:48:12.420924"
+      },
+      {
+        "name": "Exportaciones Diciembre 2022",
+        "url": "https://datos.gob.cl/dataset/8d91a332-8c94-492a-8192-9a59fcd87681/resource/e02a20d6-6edd-4891-90ec-1ecaef05519e/download/exportaciones-diciembre-2022.rar",
+        "size": 4801374,
+        "created": "2023-01-30T01:17:13.428323",
+        "last_modified": "2023-01-30T01:17:13.297411"
+      }
+    ]
+  }
+}

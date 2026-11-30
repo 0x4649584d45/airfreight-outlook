@@ -1,0 +1,99 @@
+{
+  "result": {
+    "name": "registro-de-exportacion-2021",
+    "license_id": "odc-by",
+    "resources": [
+      {
+        "name": "Metadata Exportaciones",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/ac44f59e-91b8-4fcd-ac25-93e66b482c18/download/descripcion-y-estructura-de-datos-dus.xlsx",
+        "size": 17221,
+        "created": "2021-02-26T01:09:43.164207",
+        "last_modified": "2021-02-26T01:09:43.094369"
+      },
+      {
+        "name": "Exportaciones Enero  2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/882d5032-21e4-464c-a626-706b0cd57c17/download/exportaciones-enero-2021.rar",
+        "size": 5803324,
+        "created": "2021-02-26T01:34:18.554544",
+        "last_modified": "2021-02-26T01:34:18.347387"
+      },
+      {
+        "name": "Exportaciones Febrero 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/4d6e66f4-c38a-4517-a2b7-ee1d1b50e3f0/download/exportaciones-febrero-2021.rar",
+        "size": 4790347,
+        "created": "2021-03-31T01:18:37.496735",
+        "last_modified": "2021-03-31T01:18:37.406704"
+      },
+      {
+        "name": "Exportaciones Marzo 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/38d8737f-f43e-4557-80b9-81a22b957857/download/exportaciones-marzo-2021.rar",
+        "size": 5394855,
+        "created": "2021-04-30T01:51:25.673577",
+        "last_modified": "2021-04-30T01:51:25.566856"
+      },
+      {
+        "name": "Exportaciones Abril 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/fb019747-a095-47e2-a7f6-52f90f8ac64b/download/exportaciones-abril-2021.rar",
+        "size": 5239113,
+        "created": "2021-05-30T21:58:41.332642",
+        "last_modified": "2021-05-30T21:58:41.219935"
+      },
+      {
+        "name": "Exportaciones Mayo 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/e571129a-ff11-4b04-a245-7d98e0c04b03/download/exportaciones-mayo-2021.rar",
+        "size": 4736966,
+        "created": "2021-06-29T21:47:17.924797",
+        "last_modified": "2021-06-29T21:47:17.816390"
+      },
+      {
+        "name": "Exportaciones Junio 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/9e077fec-aa41-4be8-a05f-da893aee8d46/download/exportaciones-junio-2021.rar",
+        "size": 4694080,
+        "created": "2021-07-29T23:25:59.228742",
+        "last_modified": "2021-07-29T23:25:58.874238"
+      },
+      {
+        "name": "Exportaciones Julio 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/ff2855d7-72ae-4f00-8e6d-79f6d9cce0b2/download/exportaciones-julio-2021.rar",
+        "size": 4792581,
+        "created": "2021-08-30T22:31:24.425261",
+        "last_modified": "2021-08-30T22:31:24.334823"
+      },
+      {
+        "name": "Exportaciones Agosto 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/0f9af8ab-9971-4886-acde-4caddc2b06ed/download/exportaciones-agosto-2021.rar",
+        "size": 4720828,
+        "created": "2021-09-30T00:15:50.790630",
+        "last_modified": "2021-09-30T00:15:50.659723"
+      },
+      {
+        "name": "Exportaciones Septiembre 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/ae6f6253-f610-45c5-af4c-7687574b3755/download/exportaciones-septiembre-2021.rar",
+        "size": 4356846,
+        "created": "2021-10-28T19:55:27.755990",
+        "last_modified": "2021-10-28T19:55:27.598546"
+      },
+      {
+        "name": "Exportaciones octubre 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/711035a1-3b9c-4c09-9ac2-ba605e04f180/download/exportaciones-octubre-2021.rar",
+        "size": 4344793,
+        "created": "2021-11-29T20:37:28.955163",
+        "last_modified": "2021-11-29T20:37:28.833184"
+      },
+      {
+        "name": "Exportaciones Noviembre 2021",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/7a3b1165-5410-4c01-ae74-61b8cbfca3fa/download/exportaciones-noviembre-2021.rar",
+        "size": 4752531,
+        "created": "2021-12-30T19:36:55.279962",
+        "last_modified": "2021-12-30T19:36:55.083316"
+      },
+      {
+        "name": "Exportaciones diciembre  2021 ",
+        "url": "https://datos.gob.cl/dataset/4cafbdb0-d931-4e8a-b354-53ce263f9dea/resource/0cb1cb18-6c2e-4349-9e52-19114373bb88/download/exportaciones-diciembre-de-2021.rar",
+        "size": 4693713,
+        "created": "2022-01-27T21:08:17.192057",
+        "last_modified": "2022-01-27T21:08:17.074210"
+      }
+    ]
+  }
+}

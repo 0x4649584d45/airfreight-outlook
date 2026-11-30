@@ -1,0 +1,33 @@
+{
+  "2015-01_to_2025-02": {
+    "start": "2015-01",
+    "end": "2025-02",
+    "months": 122,
+    "hs2_month_rows": 11956,
+    "unique_chapters": 98,
+    "source_detail_records": 34462904,
+    "active_source_bytes": 8003596992,
+    "largest_source_file_bytes": 565223049,
+    "market_sha256": "6a556218f4a2d48876ce35aa5893e294b38740a7e69bfca3022930ee12ef14f1",
+    "hs2_sha256": "d2813febf6978d0d45da5f4382222ada3208d2adb9fccbb43f60e64678035c21",
+    "source_manifest_sha256": {
+      "schott_manifest.csv": "4d58999862964b603878a1e60bcb5946eaf2533dd9d964ef24496b6f071c01c3"
+    }
+  },
+  "2010-01_to_2025-02": {
+    "start": "2010-01",
+    "end": "2025-02",
+    "months": 182,
+    "hs2_month_rows": 17836,
+    "unique_chapters": 98,
+    "source_detail_records": 47958083,
+    "active_source_bytes": 11173766824,
+    "largest_source_file_bytes": 565223049,
+    "market_sha256": "b43a92801bd06fc4c2605942a7eba77ab3b349e42a4d15144a901e6e17712cc1",
+    "hs2_sha256": "fdc30fa2ab6e392284a7c1759e49865992128acabbc979a9281d85163bff1072",
+    "source_manifest_sha256": {
+      "schott_manifest.csv": "5a9bf1aa1cdf30bff7a2cbbee760b937484446d25aa8915614300f16fb359b82"
+    },
+    "core_overlap_bytes_match": true
+  }
+}

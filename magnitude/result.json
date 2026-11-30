@@ -1,0 +1,47 @@
+{
+  "id": "20261130-HKG-US-WACD-M12-AMOUNT",
+  "issue": "2026-11-30",
+  "series": "WorldACD:Hong-Kong-to-USA:monthly-actual-yield-including-charges:USD/kg",
+  "direction_record_id": "20261123-HKG-US-WACD-M12",
+  "target_period": "2026-12",
+  "baseline_period": "2026-10",
+  "baseline_usd_per_kg": 7.15,
+  "prior_period": "2026-09",
+  "prior_usd_per_kg": 6.73,
+  "point_usd_per_kg": 7.36,
+  "change_usd_per_kg": 0.21,
+  "change_pct": 2.94,
+  "unit": "USD/chargeable kg; actual yield including charges",
+  "method": "最近一个月绝对变动向目标期延伸一半，仅加一次；0.5 是预先指定的研究假设，尚未用该航线样本验证。",
+  "benchmark_usd_per_kg": 7.15,
+  "rules_usd_per_kg": {
+    "flat": 7.15,
+    "half_recent_change": 7.36,
+    "full_recent_change": 7.57
+  },
+  "historical": {
+    "n": 1,
+    "origin": "2026-01-23",
+    "target": "2026-02",
+    "actual": 4.96,
+    "point_usd_per_kg": 6.34,
+    "mae_usd_per_kg": 1.38,
+    "benchmark_mae_usd_per_kg": 1.19,
+    "absolute_error_by_rule": {
+      "flat": 1.19,
+      "half_recent_change": 1.38,
+      "full_recent_change": 1.57
+    },
+    "note": "已知结果后选取的一个反转月，用于说明预测能错多远；它不能估计典型误差。"
+  },
+  "interval": null,
+  "interval_note": "缺乏可依法滚动评估的连续同航线历史；尚无经覆盖率检验的预测区间。",
+  "earliest_resolution": "2027-01-01",
+  "actual": null,
+  "resolution_rule": "使用首次核实的 WorldACD 12 月月报 Hong Kong to USA 当月含费收益；冻结三种点估计按美分计算绝对误差，带符号误差=预测−实际。",
+  "source_urls": [
+    "https://www.worldacd.com/wp-content/uploads/2026/11/WorldACD-Air-Cargo-Market-Data-Oct26.pdf",
+    "https://www.worldacd.com/wp-content/uploads/2026/01/WorldACD-Air-Cargo-Market-Data-Dec25.pdf",
+    "https://www.worldacd.com/wp-content/uploads/2026/03/WorldACD-Air-Cargo-Market-Data-Feb26.pdf"
+  ]
+}

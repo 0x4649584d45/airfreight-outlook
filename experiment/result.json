@@ -1,0 +1,1827 @@
+{
+  "protocol": {
+    "version": "forward-direction-v1",
+    "fixed_on": "2026-11-10",
+    "design_status": "Retrospective protocol fixed before this implementation's evaluation; earlier related experiments and public outcomes existed. This is not a prospectively registered or untouched holdout.",
+    "target": "BLS EIUIC1312: Asia inbound air freight price index, 2000=100; regional proxy for Asia inbound US, distinct from a China-US quote",
+    "decision": "Every calendar month's 10th Shanghai morning, forecast the NEXT calendar month's index relative to the latest observed month available. Date-only US releases must be strictly earlier than the decision date. Use the frozen archived reading for each observation, not a fully reconstructed latest revised vintage.",
+    "classes": {
+      "down": "change < -2%",
+      "flat": "-2% <= change <= 2%",
+      "up": "change > 2%"
+    },
+    "test_target_start": "2024-10",
+    "test_target_end": "2026-09",
+    "selection_target_start": "2018-01",
+    "selection_target_end": "2023-12",
+    "selection_cutoff": "2024-09-09",
+    "candidate_order_for_accuracy_ties": [
+      "seasonal_median",
+      "causal_majority",
+      "flat",
+      "momentum"
+    ],
+    "selection": "Choose highest accuracy on common training-selection targets, whose outcomes are released by selection_cutoff. No test-window selection or tuning. Refit chosen rule causally as each forecast is issued.",
+    "models": {
+      "seasonal_median": "Median percentage return to the same target calendar month, at the same base-to-target calendar gap, among observations in the prior 10 calendar years whose target and base values are available at issue time; at least 5 pairs, else causal_majority.",
+      "causal_majority": "Most common class among prior target-to-base percentage returns at the current calendar gap, for targets in the preceding 120 months, with both values released by issue time. Ties prefer flat, then up, then down.",
+      "flat": "Always flat; predicted index equals latest available base.",
+      "momentum": "Latest 3-calendar-month geometric trend, extrapolated from latest available base over the target gap; fallback to flat when either endpoint is unavailable. No clipping or fitted parameter."
+    },
+    "interval": "Central empirical 80% interval: 10th/90th percentiles of prior percentage return minus selected model forecast percentage return, from last 120 matured historical decision records. At least 24 records. Every error must have target and base released by current issue date.",
+    "missing_targets": "Keep missing target months as gaps; never interpolate target or base values. Compare all four models only on the same available targets.",
+    "december_2025_exception": "December 2025 value 190 is the prior-month reading archived on 2026-03-05, not an authenticated first print. The December release was February 10 2026 in US morning (after Shanghai morning cutoff); no same-day value is used. Report a sensitivity excluding the December 2025 scored target.",
+    "availability": "Verified release dates where supplied. For earlier mirror observations, assume availability at end of second following month, explicitly a conservative simulation convention; this need not equal first publication and cannot establish a vintage-correct historical replay.",
+    "latest_as_of": "2026-11-10",
+    "limits": "Frozen public values may be revised; historical first-published vintages are unavailable. Broad regional proxy, small test sample, release-calendar assumptions, and prior outcome exposure limit claims about live China-US directional skill."
+  },
+  "input_sha256": {
+    "CONTRACT.json": "9a563753ebf6cf816ed6dfded51af3114987992fdefd3c6ab1ed39a729599073",
+    "inputs/bls_releases.csv": "db75f2aa0ffee47af9eac43d545f4fb6e7ca00d171837b28b29d062e8dd795b5",
+    "inputs/external.csv": "6434b893920e71b15737bd6f68365f1d4ca68184e8a6bc21acf6226637f9757f",
+    "inputs/ORIGINAL_FACTORS.md": "12295243660ecb673428063f4cf9a4bee2492e159b0e53107787e93e32fd3212",
+    "inputs/PROVENANCE.json": "c4a96fbe098421d7a97c3c9c49e9e218ec4f13c6c7f65bdc8f12d2cab28b5b55",
+    "inputs/verified_early_releases.csv": "09968a58588cb2cf3fec2077daaaa76ac0e5fca2d27aae0fb84c9a10b51525d3"
+  },
+  "selected_model": "momentum",
+  "selection_scores": {
+    "seasonal_median": {
+      "n": 72,
+      "correct": 27,
+      "accuracy": 0.375,
+      "accuracy_wilson_95": [
+        0.272192,
+        0.490471
+      ],
+      "actual_class_counts": {
+        "down": 28,
+        "flat": 13,
+        "up": 31
+      },
+      "predicted_class_counts": {
+        "flat": 45,
+        "down": 7,
+        "up": 20
+      },
+      "recall": {
+        "down": 0.17857142857142858,
+        "flat": 0.6923076923076923,
+        "up": 0.41935483870967744
+      },
+      "balanced_accuracy": 0.43007798652959944,
+      "confusion_rows_actual_columns_predicted": {
+        "down": {
+          "down": 5,
+          "flat": 19,
+          "up": 4
+        },
+        "flat": {
+          "down": 1,
+          "flat": 9,
+          "up": 3
+        },
+        "up": {
+          "down": 1,
+          "flat": 17,
+          "up": 13
+        }
+      }
+    },
+    "causal_majority": {
+      "n": 72,
+      "correct": 19,
+      "accuracy": 0.263889,
+      "accuracy_wilson_95": [
+        0.175938,
+        0.375759
+      ],
+      "actual_class_counts": {
+        "down": 28,
+        "flat": 13,
+        "up": 31
+      },
+      "predicted_class_counts": {
+        "flat": 47,
+        "up": 25
+      },
+      "recall": {
+        "down": 0.0,
+        "flat": 0.8461538461538461,
+        "up": 0.25806451612903225
+      },
+      "balanced_accuracy": 0.3680727874276261,
+      "confusion_rows_actual_columns_predicted": {
+        "down": {
+          "down": 0,
+          "flat": 13,
+          "up": 15
+        },
+        "flat": {
+          "down": 0,
+          "flat": 11,
+          "up": 2
+        },
+        "up": {
+          "down": 0,
+          "flat": 23,
+          "up": 8
+        }
+      }
+    },
+    "flat": {
+      "n": 72,
+      "correct": 13,
+      "accuracy": 0.180556,
+      "accuracy_wilson_95": [
+        0.108668,
+        0.284803
+      ],
+      "actual_class_counts": {
+        "down": 28,
+        "flat": 13,
+        "up": 31
+      },
+      "predicted_class_counts": {
+        "flat": 72
+      },
+      "recall": {
+        "down": 0.0,
+        "flat": 1.0,
+        "up": 0.0
+      },
+      "balanced_accuracy": 0.3333333333333333,
+      "confusion_rows_actual_columns_predicted": {
+        "down": {
+          "down": 0,
+          "flat": 28,
+          "up": 0
+        },
+        "flat": {
+          "down": 0,
+          "flat": 13,
+          "up": 0
+        },
+        "up": {
+          "down": 0,
+          "flat": 31,
+          "up": 0
+        }
+      }
+    },
+    "momentum": {
+      "n": 72,
+      "correct": 28,
+      "accuracy": 0.388889,
+      "accuracy_wilson_95": [
+        0.284657,
+        0.504376
+      ],
+      "actual_class_counts": {
+        "down": 28,
+        "flat": 13,
+        "up": 31
+      },
+      "predicted_class_counts": {
+        "up": 32,
+        "down": 33,
+        "flat": 7
+      },
+      "recall": {
+        "down": 0.5357142857142857,
+        "flat": 0.07692307692307693,
+        "up": 0.3870967741935484
+      },
+      "balanced_accuracy": 0.33324471227697033,
+      "confusion_rows_actual_columns_predicted": {
+        "down": {
+          "down": 15,
+          "flat": 2,
+          "up": 11
+        },
+        "flat": {
+          "down": 3,
+          "flat": 1,
+          "up": 9
+        },
+        "up": {
+          "down": 15,
+          "flat": 4,
+          "up": 12
+        }
+      }
+    }
+  },
+  "test": {
+    "planned_n": 24,
+    "actual_n": 23,
+    "missing_target_months": [
+      "2025-10"
+    ],
+    "scores": {
+      "seasonal_median": {
+        "n": 23,
+        "correct": 11,
+        "accuracy": 0.478261,
+        "accuracy_wilson_95": [
+          0.292372,
+          0.670373
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 11
+        },
+        "predicted_class_counts": {
+          "flat": 7,
+          "up": 8,
+          "down": 8
+        },
+        "recall": {
+          "down": 0.6,
+          "flat": 0.0,
+          "up": 0.45454545454545453
+        },
+        "balanced_accuracy": 0.3515151515151515,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 6,
+            "flat": 3,
+            "up": 1
+          },
+          "flat": {
+            "down": 0,
+            "flat": 0,
+            "up": 2
+          },
+          "up": {
+            "down": 2,
+            "flat": 4,
+            "up": 5
+          }
+        }
+      },
+      "causal_majority": {
+        "n": 23,
+        "correct": 11,
+        "accuracy": 0.478261,
+        "accuracy_wilson_95": [
+          0.292372,
+          0.670373
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 11
+        },
+        "predicted_class_counts": {
+          "up": 23
+        },
+        "recall": {
+          "down": 0.0,
+          "flat": 0.0,
+          "up": 1.0
+        },
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 0,
+            "flat": 0,
+            "up": 10
+          },
+          "flat": {
+            "down": 0,
+            "flat": 0,
+            "up": 2
+          },
+          "up": {
+            "down": 0,
+            "flat": 0,
+            "up": 11
+          }
+        }
+      },
+      "flat": {
+        "n": 23,
+        "correct": 2,
+        "accuracy": 0.086957,
+        "accuracy_wilson_95": [
+          0.02418,
+          0.26796
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 11
+        },
+        "predicted_class_counts": {
+          "flat": 23
+        },
+        "recall": {
+          "down": 0.0,
+          "flat": 1.0,
+          "up": 0.0
+        },
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 0,
+            "flat": 10,
+            "up": 0
+          },
+          "flat": {
+            "down": 0,
+            "flat": 2,
+            "up": 0
+          },
+          "up": {
+            "down": 0,
+            "flat": 11,
+            "up": 0
+          }
+        }
+      },
+      "momentum": {
+        "n": 23,
+        "correct": 8,
+        "accuracy": 0.347826,
+        "accuracy_wilson_95": [
+          0.188113,
+          0.551097
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 11
+        },
+        "predicted_class_counts": {
+          "up": 11,
+          "down": 9,
+          "flat": 3
+        },
+        "recall": {
+          "down": 0.3,
+          "flat": 0.0,
+          "up": 0.45454545454545453
+        },
+        "balanced_accuracy": 0.2515151515151515,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 3,
+            "flat": 1,
+            "up": 6
+          },
+          "flat": {
+            "down": 2,
+            "flat": 0,
+            "up": 0
+          },
+          "up": {
+            "down": 4,
+            "flat": 2,
+            "up": 5
+          }
+        }
+      }
+    },
+    "sensitivity_excluding_december_2025": {
+      "seasonal_median": {
+        "n": 22,
+        "correct": 10,
+        "accuracy": 0.454545,
+        "accuracy_wilson_95": [
+          0.269203,
+          0.653402
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 10
+        },
+        "predicted_class_counts": {
+          "flat": 7,
+          "up": 7,
+          "down": 8
+        },
+        "recall": {
+          "down": 0.6,
+          "flat": 0.0,
+          "up": 0.4
+        },
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 6,
+            "flat": 3,
+            "up": 1
+          },
+          "flat": {
+            "down": 0,
+            "flat": 0,
+            "up": 2
+          },
+          "up": {
+            "down": 2,
+            "flat": 4,
+            "up": 4
+          }
+        }
+      },
+      "causal_majority": {
+        "n": 22,
+        "correct": 10,
+        "accuracy": 0.454545,
+        "accuracy_wilson_95": [
+          0.269203,
+          0.653402
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 10
+        },
+        "predicted_class_counts": {
+          "up": 22
+        },
+        "recall": {
+          "down": 0.0,
+          "flat": 0.0,
+          "up": 1.0
+        },
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 0,
+            "flat": 0,
+            "up": 10
+          },
+          "flat": {
+            "down": 0,
+            "flat": 0,
+            "up": 2
+          },
+          "up": {
+            "down": 0,
+            "flat": 0,
+            "up": 10
+          }
+        }
+      },
+      "flat": {
+        "n": 22,
+        "correct": 2,
+        "accuracy": 0.090909,
+        "accuracy_wilson_95": [
+          0.025295,
+          0.278149
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 10
+        },
+        "predicted_class_counts": {
+          "flat": 22
+        },
+        "recall": {
+          "down": 0.0,
+          "flat": 1.0,
+          "up": 0.0
+        },
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 0,
+            "flat": 10,
+            "up": 0
+          },
+          "flat": {
+            "down": 0,
+            "flat": 2,
+            "up": 0
+          },
+          "up": {
+            "down": 0,
+            "flat": 10,
+            "up": 0
+          }
+        }
+      },
+      "momentum": {
+        "n": 22,
+        "correct": 7,
+        "accuracy": 0.318182,
+        "accuracy_wilson_95": [
+          0.163606,
+          0.526814
+        ],
+        "actual_class_counts": {
+          "down": 10,
+          "flat": 2,
+          "up": 10
+        },
+        "predicted_class_counts": {
+          "up": 10,
+          "down": 9,
+          "flat": 3
+        },
+        "recall": {
+          "down": 0.3,
+          "flat": 0.0,
+          "up": 0.4
+        },
+        "balanced_accuracy": 0.23333333333333334,
+        "confusion_rows_actual_columns_predicted": {
+          "down": {
+            "down": 3,
+            "flat": 1,
+            "up": 6
+          },
+          "flat": {
+            "down": 2,
+            "flat": 0,
+            "up": 0
+          },
+          "up": {
+            "down": 4,
+            "flat": 2,
+            "up": 4
+          }
+        }
+      }
+    },
+    "chosen_vs_benchmarks": {
+      "causal_majority": {
+        "wins": 3,
+        "losses": 6,
+        "ties": 14,
+        "exact_two_sided_sign_p": 0.507812
+      },
+      "flat": {
+        "wins": 8,
+        "losses": 2,
+        "ties": 13,
+        "exact_two_sided_sign_p": 0.109375
+      }
+    },
+    "interval": {
+      "n": 23,
+      "covered": 18,
+      "coverage": 0.782608695652174,
+      "nominal_coverage": 0.8,
+      "caveat": "Empirical rolling residual interval; serial dependence and regional revisions affect coverage."
+    },
+    "predictions": [
+      {
+        "issue_date": "2024-09-10",
+        "target_month": "2024-10",
+        "base_month": "2024-07",
+        "base_index": 186.9,
+        "base_release_date": "2024-08-15",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_08152024.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -0.58302239,
+            "direction": "flat",
+            "index": 185.81033116
+          },
+          "causal_majority": {
+            "change_pct": 7.29981302,
+            "direction": "up",
+            "index": 200.54335053
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 186.9
+          },
+          "momentum": {
+            "change_pct": 9.42622951,
+            "direction": "up",
+            "index": 204.51762295
+          }
+        },
+        "actual_index": 218.8,
+        "actual_change_pct": 17.06795078,
+        "actual_direction": "up",
+        "actual_release_date": "2024-11-15",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_11152024.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -11.272685,
+            30.553492
+          ],
+          "index_80": [
+            165.831351,
+            244.004476
+          ]
+        }
+      },
+      {
+        "issue_date": "2024-10-10",
+        "target_month": "2024-11",
+        "base_month": "2024-08",
+        "base_index": 190.9,
+        "base_release_date": "2024-09-13",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_09132024.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 6.5211312,
+            "direction": "up",
+            "index": 203.34883946
+          },
+          "causal_majority": {
+            "change_pct": 7.47308423,
+            "direction": "up",
+            "index": 205.1661178
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 190.9
+          },
+          "momentum": {
+            "change_pct": 16.26065773,
+            "direction": "up",
+            "index": 221.94159562
+          }
+        },
+        "actual_index": 198.1,
+        "actual_change_pct": 3.77160817,
+        "actual_direction": "up",
+        "actual_release_date": "2024-12-13",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_12132024.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -4.438257,
+            37.38792
+          ],
+          "index_80": [
+            182.427367,
+            262.273539
+          ]
+        }
+      },
+      {
+        "issue_date": "2024-11-10",
+        "target_month": "2024-12",
+        "base_month": "2024-09",
+        "base_index": 197.6,
+        "base_release_date": "2024-10-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_10162024.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 4.2082754,
+            "direction": "up",
+            "index": 205.91555219
+          },
+          "causal_majority": {
+            "change_pct": 7.89221494,
+            "direction": "up",
+            "index": 213.19501672
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 197.6
+          },
+          "momentum": {
+            "change_pct": 16.44077784,
+            "direction": "up",
+            "index": 230.08697702
+          }
+        },
+        "actual_index": 203.8,
+        "actual_change_pct": 3.13765182,
+        "actual_direction": "up",
+        "actual_release_date": "2025-01-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_01162025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -4.258137,
+            37.56804
+          ],
+          "index_80": [
+            189.185922,
+            271.834447
+          ]
+        }
+      },
+      {
+        "issue_date": "2024-12-10",
+        "target_month": "2025-01",
+        "base_month": "2024-10",
+        "base_index": 218.8,
+        "base_release_date": "2024-11-15",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_11152024.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -0.43291939,
+            "direction": "flat",
+            "index": 217.85277238
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 236.98522427
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 218.8
+          },
+          "momentum": {
+            "change_pct": 17.06795078,
+            "direction": "up",
+            "index": 256.1446763
+          }
+        },
+        "actual_index": 193.2,
+        "actual_change_pct": -11.70018282,
+        "actual_direction": "down",
+        "actual_release_date": "2025-02-14",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_02142025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -3.630964,
+            38.195213
+          ],
+          "index_80": [
+            210.855451,
+            302.371126
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-01-10",
+        "target_month": "2025-02",
+        "base_month": "2024-11",
+        "base_index": 198.1,
+        "base_release_date": "2024-12-13",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_12132024.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -8.25540244,
+            "direction": "down",
+            "index": 181.74604777
+          },
+          "causal_majority": {
+            "change_pct": 7.89221494,
+            "direction": "up",
+            "index": 213.73447779
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 198.1
+          },
+          "momentum": {
+            "change_pct": 3.77160817,
+            "direction": "up",
+            "index": 205.57155579
+          }
+        },
+        "actual_index": 166.3,
+        "actual_change_pct": -16.05249874,
+        "actual_direction": "down",
+        "actual_release_date": "2025-03-18",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_03182025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -16.927307,
+            24.898871
+          ],
+          "index_80": [
+            164.567006,
+            247.424663
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-02-10",
+        "target_month": "2025-03",
+        "base_month": "2024-12",
+        "base_index": 203.8,
+        "base_release_date": "2025-01-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_01162025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -7.49163754,
+            "direction": "down",
+            "index": 188.53204269
+          },
+          "causal_majority": {
+            "change_pct": 7.47308423,
+            "direction": "up",
+            "index": 219.03014566
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 203.8
+          },
+          "momentum": {
+            "change_pct": 3.13765182,
+            "direction": "up",
+            "index": 210.19453441
+          }
+        },
+        "actual_index": 173.8,
+        "actual_change_pct": -14.72031403,
+        "actual_direction": "down",
+        "actual_release_date": "2025-04-15",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_04152025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -17.561263,
+            24.264914
+          ],
+          "index_80": [
+            168.010146,
+            253.251895
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-03-10",
+        "target_month": "2025-04",
+        "base_month": "2025-01",
+        "base_index": 193.2,
+        "base_release_date": "2025-02-14",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_02142025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 0.06435778,
+            "direction": "flat",
+            "index": 193.32433923
+          },
+          "causal_majority": {
+            "change_pct": 7.89221494,
+            "direction": "up",
+            "index": 208.44775926
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 193.2
+          },
+          "momentum": {
+            "change_pct": -11.70018282,
+            "direction": "down",
+            "index": 170.5952468
+          }
+        },
+        "actual_index": 179.4,
+        "actual_change_pct": -7.14285714,
+        "actual_direction": "down",
+        "actual_release_date": "2025-05-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_05162025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -32.791973,
+            9.42708
+          ],
+          "index_80": [
+            129.845908,
+            211.413118
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-04-10",
+        "target_month": "2025-05",
+        "base_month": "2025-02",
+        "base_index": 166.3,
+        "base_release_date": "2025-03-18",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_03182025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 2.51453387,
+            "direction": "up",
+            "index": 170.48166983
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 180.12176781
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 166.3
+          },
+          "momentum": {
+            "change_pct": -16.05249874,
+            "direction": "down",
+            "index": 139.6046946
+          }
+        },
+        "actual_index": 165.9,
+        "actual_change_pct": -0.24052916,
+        "actual_direction": "flat",
+        "actual_release_date": "2025-06-17",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_06172025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -37.144289,
+            5.074764
+          ],
+          "index_80": [
+            104.529048,
+            174.739332
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-05-10",
+        "target_month": "2025-06",
+        "base_month": "2025-03",
+        "base_index": 173.8,
+        "base_release_date": "2025-04-15",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_04152025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 2.27044405,
+            "direction": "up",
+            "index": 177.74603176
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 188.24511873
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 173.8
+          },
+          "momentum": {
+            "change_pct": -14.72031403,
+            "direction": "down",
+            "index": 148.21609421
+          }
+        },
+        "actual_index": 175.7,
+        "actual_change_pct": 1.09321059,
+        "actual_direction": "flat",
+        "actual_release_date": "2025-07-17",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_07172025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -35.812104,
+            6.406948
+          ],
+          "index_80": [
+            111.558563,
+            184.935276
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-06-10",
+        "target_month": "2025-07",
+        "base_month": "2025-04",
+        "base_index": 179.4,
+        "base_release_date": "2025-05-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_05162025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 1.24702244,
+            "direction": "flat",
+            "index": 181.63715825
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 194.31055409
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 179.4
+          },
+          "momentum": {
+            "change_pct": -7.14285714,
+            "direction": "down",
+            "index": 166.58571429
+          }
+        },
+        "actual_index": 175.0,
+        "actual_change_pct": -2.45261984,
+        "actual_direction": "down",
+        "actual_release_date": "2025-08-15",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_08152025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -28.234647,
+            13.984405
+          ],
+          "index_80": [
+            128.747043,
+            204.488023
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-07-10",
+        "target_month": "2025-08",
+        "base_month": "2025-05",
+        "base_index": 165.9,
+        "base_release_date": "2025-06-17",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_06172025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -4.07084855,
+            "direction": "down",
+            "index": 159.14646226
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 179.68852243
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 165.9
+          },
+          "momentum": {
+            "change_pct": -0.24052916,
+            "direction": "flat",
+            "index": 165.50096212
+          }
+        },
+        "actual_index": 179.4,
+        "actual_change_pct": 8.13743219,
+        "actual_direction": "up",
+        "actual_release_date": "2025-09-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_09162025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -21.332319,
+            20.886733
+          ],
+          "index_80": [
+            130.509682,
+            200.55109
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-08-10",
+        "target_month": "2025-09",
+        "base_month": "2025-06",
+        "base_index": 175.7,
+        "base_release_date": "2025-07-17",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_07172025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -2.71272875,
+            "direction": "down",
+            "index": 170.93373559
+          },
+          "causal_majority": {
+            "change_pct": 8.31134565,
+            "direction": "up",
+            "index": 190.3030343
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 175.7
+          },
+          "momentum": {
+            "change_pct": 1.09321059,
+            "direction": "flat",
+            "index": 177.620771
+          }
+        },
+        "actual_index": 165.8,
+        "actual_change_pct": -5.63460444,
+        "actual_direction": "down",
+        "actual_release_date": "2025-12-03",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_12032025.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -19.99858,
+            22.220473
+          ],
+          "index_80": [
+            140.562496,
+            214.741371
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-10-10",
+        "target_month": "2025-11",
+        "base_month": "2025-08",
+        "base_index": 179.4,
+        "base_release_date": "2025-09-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_09162025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 118,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 6.5211312,
+            "direction": "up",
+            "index": 191.09890937
+          },
+          "causal_majority": {
+            "change_pct": 8.22438892,
+            "direction": "up",
+            "index": 194.15455372
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 179.4
+          },
+          "momentum": {
+            "change_pct": 8.13743219,
+            "direction": "up",
+            "index": 193.99855335
+          }
+        },
+        "actual_index": 175.3,
+        "actual_change_pct": -2.28539576,
+        "actual_direction": "down",
+        "actual_release_date": "2026-01-15",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_01152026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -12.954358,
+            29.264695
+          ],
+          "index_80": [
+            156.159882,
+            231.900862
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-11-10",
+        "target_month": "2025-12",
+        "base_month": "2025-08",
+        "base_index": 179.4,
+        "base_release_date": "2025-09-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_09162025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 4,
+        "training_return_n": 117,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 5.98184253,
+            "direction": "up",
+            "index": 190.1314255
+          },
+          "causal_majority": {
+            "change_pct": 9.7304487,
+            "direction": "up",
+            "index": 196.85642497
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 179.4
+          },
+          "momentum": {
+            "change_pct": 10.9944858,
+            "direction": "up",
+            "index": 199.12410752
+          }
+        },
+        "actual_index": 190.0,
+        "actual_change_pct": 5.90858417,
+        "actual_direction": "up",
+        "actual_release_date": "2026-03-05",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_03052026.htm",
+        "actual_vintage": "prior_month_archived_revision",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -10.097304,
+            32.121748
+          ],
+          "index_80": [
+            161.285436,
+            237.026416
+          ]
+        }
+      },
+      {
+        "issue_date": "2025-12-10",
+        "target_month": "2026-01",
+        "base_month": "2025-09",
+        "base_index": 165.8,
+        "base_release_date": "2025-12-03",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_12032025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 4,
+        "training_return_n": 117,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -0.28460482,
+            "direction": "flat",
+            "index": 165.3281252
+          },
+          "causal_majority": {
+            "change_pct": 9.7304487,
+            "direction": "up",
+            "index": 181.93308394
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 165.8
+          },
+          "momentum": {
+            "change_pct": -7.4413483,
+            "direction": "down",
+            "index": 153.46224452
+          }
+        },
+        "actual_index": 173.2,
+        "actual_change_pct": 4.46320869,
+        "actual_direction": "up",
+        "actual_release_date": "2026-03-05",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_03052026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -28.533138,
+            13.685914
+          ],
+          "index_80": [
+            118.492057,
+            188.491246
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-01-10",
+        "target_month": "2026-02",
+        "base_month": "2025-09",
+        "base_index": 165.8,
+        "base_release_date": "2025-12-03",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_12032025.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 5,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -3.27804819,
+            "direction": "down",
+            "index": 160.3649961
+          },
+          "causal_majority": {
+            "change_pct": 10.2913791,
+            "direction": "up",
+            "index": 182.86310654
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 165.8
+          },
+          "momentum": {
+            "change_pct": -9.21349979,
+            "direction": "down",
+            "index": 150.52401736
+          }
+        },
+        "actual_index": 171.2,
+        "actual_change_pct": 3.25693607,
+        "actual_direction": "up",
+        "actual_release_date": "2026-03-25",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_03252026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -30.30529,
+            11.913763
+          ],
+          "index_80": [
+            115.553829,
+            185.553018
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-02-10",
+        "target_month": "2026-03",
+        "base_month": "2025-11",
+        "base_index": 175.3,
+        "base_release_date": "2026-01-15",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_01152026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 4,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -9.98399615,
+            "direction": "down",
+            "index": 157.79805475
+          },
+          "causal_majority": {
+            "change_pct": 9.7304487,
+            "direction": "up",
+            "index": 192.35747657
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 175.3
+          },
+          "momentum": {
+            "change_pct": -3.03552809,
+            "direction": "down",
+            "index": 169.97871925
+          }
+        },
+        "actual_index": 160.8,
+        "actual_change_pct": -8.27153451,
+        "actual_direction": "down",
+        "actual_release_date": "2026-04-15",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_04152026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -24.127318,
+            18.091734
+          ],
+          "index_80": [
+            133.004811,
+            207.01481
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-03-10",
+        "target_month": "2026-04",
+        "base_month": "2026-01",
+        "base_index": 173.2,
+        "base_release_date": "2026-03-05",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_03052026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -1.51958437,
+            "direction": "flat",
+            "index": 170.56807986
+          },
+          "causal_majority": {
+            "change_pct": 8.66396761,
+            "direction": "up",
+            "index": 188.2059919
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 173.2
+          },
+          "momentum": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 173.2
+          }
+        },
+        "actual_index": 179.5,
+        "actual_change_pct": 3.63741339,
+        "actual_direction": "up",
+        "actual_release_date": "2026-05-14",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_05142026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -21.09179,
+            21.127262
+          ],
+          "index_80": [
+            136.66902,
+            209.792418
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-04-10",
+        "target_month": "2026-05",
+        "base_month": "2026-02",
+        "base_index": 171.2,
+        "base_release_date": "2026-03-25",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_03252026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 2.51453387,
+            "direction": "up",
+            "index": 175.50488199
+          },
+          "causal_majority": {
+            "change_pct": 8.66396761,
+            "direction": "up",
+            "index": 186.03271255
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 171.2
+          },
+          "momentum": {
+            "change_pct": -2.33884769,
+            "direction": "down",
+            "index": 167.19589276
+          }
+        },
+        "actual_index": 218.1,
+        "actual_change_pct": 27.39485981,
+        "actual_direction": "up",
+        "actual_release_date": "2026-06-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_06162026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -23.430638,
+            18.788415
+          ],
+          "index_80": [
+            131.086748,
+            203.365766
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-05-10",
+        "target_month": "2026-06",
+        "base_month": "2026-03",
+        "base_index": 160.8,
+        "base_release_date": "2026-04-15",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_04152026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 2.27044405,
+            "direction": "up",
+            "index": 164.45087404
+          },
+          "causal_majority": {
+            "change_pct": 8.66396761,
+            "direction": "up",
+            "index": 174.73165992
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 160.8
+          },
+          "momentum": {
+            "change_pct": -15.36842105,
+            "direction": "down",
+            "index": 136.08757895
+          }
+        },
+        "actual_index": 213.4,
+        "actual_change_pct": 32.71144279,
+        "actual_direction": "up",
+        "actual_release_date": "2026-07-17",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_07172026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -36.460211,
+            5.758841
+          ],
+          "index_80": [
+            102.17198,
+            170.060217
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-06-10",
+        "target_month": "2026-07",
+        "base_month": "2026-04",
+        "base_index": 179.5,
+        "base_release_date": "2026-05-14",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_05142026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": 1.24702244,
+            "direction": "flat",
+            "index": 181.73840528
+          },
+          "causal_majority": {
+            "change_pct": 8.48765663,
+            "direction": "up",
+            "index": 194.73534365
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 179.5
+          },
+          "momentum": {
+            "change_pct": 3.63741339,
+            "direction": "up",
+            "index": 186.02915704
+          }
+        },
+        "actual_index": 199.3,
+        "actual_change_pct": 11.03064067,
+        "actual_direction": "up",
+        "actual_release_date": "2026-08-18",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_08182026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            -17.454377,
+            24.764676
+          ],
+          "index_80": [
+            148.169394,
+            223.952593
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-07-10",
+        "target_month": "2026-08",
+        "base_month": "2026-05",
+        "base_index": 218.1,
+        "base_release_date": "2026-06-16",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_06162026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -3.12862015,
+            "direction": "down",
+            "index": 211.27647946
+          },
+          "causal_majority": {
+            "change_pct": 8.66396761,
+            "direction": "up",
+            "index": 236.99611336
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 218.1
+          },
+          "momentum": {
+            "change_pct": 27.39485981,
+            "direction": "up",
+            "index": 277.84818925
+          }
+        },
+        "actual_index": 206.1,
+        "actual_change_pct": -5.50206327,
+        "actual_direction": "down",
+        "actual_release_date": "2026-09-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_09162026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            6.30307,
+            48.647201
+          ],
+          "index_80": [
+            231.846995,
+            324.199545
+          ]
+        }
+      },
+      {
+        "issue_date": "2026-08-10",
+        "target_month": "2026-09",
+        "base_month": "2026-06",
+        "base_index": 213.4,
+        "base_release_date": "2026-07-17",
+        "base_source": "https://www.bls.gov/news.release/archives/ximpim_07172026.htm",
+        "base_vintage": "archived_release_reading",
+        "base_availability": "verified_release",
+        "calendar_gap": 3,
+        "training_return_n": 116,
+        "seasonal_return_n": 10,
+        "forecasts": {
+          "seasonal_median": {
+            "change_pct": -2.71272875,
+            "direction": "down",
+            "index": 207.61103685
+          },
+          "causal_majority": {
+            "change_pct": 8.86582799,
+            "direction": "up",
+            "index": 232.31967694
+          },
+          "flat": {
+            "change_pct": 0.0,
+            "direction": "flat",
+            "index": 213.4
+          },
+          "momentum": {
+            "change_pct": 32.71144279,
+            "direction": "up",
+            "index": 283.20621891
+          }
+        },
+        "actual_index": 207.7,
+        "actual_change_pct": -2.6710403,
+        "actual_direction": "down",
+        "actual_release_date": "2026-10-16",
+        "actual_source": "https://www.bls.gov/news.release/archives/ximpim_10162026.htm",
+        "actual_vintage": "archived_release_reading",
+        "selected_model_interval": {
+          "n": 120,
+          "change_pct_80": [
+            11.619653,
+            55.660107
+          ],
+          "index_80": [
+            238.196339,
+            332.178668
+          ]
+        }
+      }
+    ]
+  },
+  "latest": {
+    "issue_date": "2026-11-10",
+    "target_month": "2026-12",
+    "base_month": "2026-09",
+    "base_index": 207.7,
+    "base_release_date": "2026-10-16",
+    "base_source": "https://www.bls.gov/news.release/archives/ximpim_10162026.htm",
+    "base_vintage": "archived_release_reading",
+    "base_availability": "verified_release",
+    "calendar_gap": 3,
+    "training_return_n": 116,
+    "seasonal_return_n": 10,
+    "forecasts": {
+      "seasonal_median": {
+        "change_pct": 5.78208672,
+        "direction": "up",
+        "index": 219.70939412
+      },
+      "causal_majority": {
+        "change_pct": 8.86582799,
+        "direction": "up",
+        "index": 226.11432474
+      },
+      "flat": {
+        "change_pct": 0.0,
+        "direction": "flat",
+        "index": 207.7
+      },
+      "momentum": {
+        "change_pct": -2.6710403,
+        "direction": "down",
+        "index": 202.1522493
+      }
+    },
+    "selected_model": "momentum",
+    "call": {
+      "change_pct": -2.6710403,
+      "direction": "down",
+      "index": 202.1522493
+    },
+    "uncertainty": {
+      "n": 120,
+      "change_pct_80": [
+        -24.773026,
+        20.277624
+      ],
+      "index_80": [
+        156.246425,
+        249.816625
+      ]
+    },
+    "confidence": "low: small retrospective test, regional proxy, historical release assumptions and unreconstructed revisions",
+    "business_use": "Scenario planning for capacity and procurement; update with current lane quotes, not a China-US quote or a budget price."
+  },
+  "caution": "Retrospective pseudo-real-time study. Verified dates mask values until release, but revised mirror data and archived readings do not reconstruct every information vintage. No prospective accuracy claim."
+}
