@@ -1,6 +1,10 @@
 # Airfreight Outlook
 
-[中文说明](README.zh-CN.md) · [Executive brief (open the HTML locally)](docs/index.html) · [Sources and data rights](NOTICES.md)
+**[Try the calculator](https://0x4649584d45.github.io/airfreight/)** · [December checks](docs/observations.md) · [中文说明](README.zh-CN.md) · [Data rights](NOTICES.md)
+
+[![A ten-tonne booking costs CNY 10,000 more at a lock of 41 than a wait assumption of 40.](docs/previews/lock-or-wait.jpg)](https://0x4649584d45.github.io/airfreight/)
+
+I redirected the prototype from shipment quoting to the manager’s capacity decision and required comparable prices with publication dates. Codex implemented the research, models and software. On 7 and 14 December, neither qualifying price had arrived by the time of the check, before 10:00 in Shanghai.
 
 **Should a freight forwarder commit capacity now or wait for a better rate?** A decision depends on how far a price might move, the cost of being wrong, and whether the number measures what the forwarder will actually buy. This local research application answers those questions separately for each market. It does not require carrier contracts or customer records.
 
@@ -9,8 +13,6 @@
 | **Shanghai Pudong → Los Angeles: lock two weeks ahead?** | **No defensible market point forecast yet.** Of 78 elapsed departure weeks examined, none has a verifiable price for the same 500 kg+ direct product, buyer, fee scope and publication cutoff. Use two comparable assumptions instead: for 10,000 chargeable kg, locking at CNY 41/kg versus waiting at CNY 40/kg costs CNY 10,000 extra if the assumed spot rate materialises. [Data qualification](route_search/shanghai_experiment/README.md) |
 | **Hong Kong → United States: December yield** | **USD 7.36 per chargeable kg**, up USD 0.21 (+2.94%) versus the published October yield of 7.15. The rule projects half the last monthly increase; it is a dated, unscored hypothesis. There is insufficient licensed history to estimate a typical error for this lane. [Frozen estimate and benchmark](magnitude/result.json) |
 | **Santiago → Miami: does the method work with a longer public series?** | December's estimate was **USD 1.8819 per gross kg**, down 6.27% from September. In 12 historical decisions the three-observation mean had a mean absolute error (MAE) of **0.2205**, versus **0.2896** for carrying forward the latest value. Those months informed model choice. The forecast fall of 0.1259 was smaller than the historical MAE. This is a Chilean customs DDP freight-cost cohort, not a substitute for the China lane. [Prices, cutoffs and errors](route_search/chile_model/README.md) |
-
-![Executive brief: an illustrative Shanghai lock-cost decision alongside distinct Hong Kong and Chile forecasts.](docs/previews/executive-brief.png)
 
 **Run the dashboard.** Download this repository and unzip it. With Python 3.10+ installed, run the command from the unzipped directory. Windows users can also double-click [Start-Outlook.cmd](Start-Outlook.cmd).
 
