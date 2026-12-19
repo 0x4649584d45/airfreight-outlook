@@ -1,20 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lock or wait? · Airfreight Outlook</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f5f4ec;color:#143d3b;font:17px/1.54 Arial,sans-serif}a{color:inherit;text-underline-offset:4px}nav,main,footer{width:min(1220px,91%);margin:auto}nav,footer,.pair,.route,.tabs{display:flex;justify-content:space-between;align-items:center;gap:16px}nav,footer{padding:20px 0;font-size:15px}nav a:first-child{font-weight:bold;text-decoration:none}h1,h2,h3,p,figure{margin:0}h1{font:500 clamp(44px,5vw,74px)/.98 Arial;letter-spacing:-.07em;margin:14px 0 18px}h2{font-size:clamp(29px,3.2vw,48px);letter-spacing:-.05em;line-height:1.04;margin-bottom:18px}h3{font-size:21px;margin:14px 0;letter-spacing:-.025em}p+p{margin-top:14px}small,.tag,.tabs button,.route,.nums,.stamp{font:600 12px/1.4 Consolas,monospace;letter-spacing:.06em;text-transform:uppercase}.hero{background:#003d39;display:grid;grid-template-columns:46% 54%;color:#f5f4e5}.poster{position:relative;min-height:530px}.poster img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:50% center}.route{position:absolute;inset:auto 0 0;background:#002b2aba;padding:18px 6%;font-size:16px;backdrop-filter:blur(8px)}.route b{flex:auto;border-top:1px dashed #fff9;text-align:center;line-height:0}.route i{font:14px Arial;text-transform:none;letter-spacing:0}.panel{padding:clamp(26px,3vw,48px)}.tag{color:#c2faab}.sub{color:#c8ddd6;font-size:16px;max-width:49ch}.inputs{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin:23px 0 14px}label{font-size:14px;color:#e2f3ed}input{display:block;width:100%;font:600 25px/1.1 Consolas,monospace;color:#fff;background:#ffffff0d;border:0;border-bottom:1px solid #ceded5;padding:10px 8px;border-radius:0;margin-top:6px;min-width:0}
-.tabs{justify-content:flex-start;flex-wrap:wrap;gap:6px}.tabs button{background:none;border:1px solid #67908a;color:#effcf3;cursor:pointer;padding:7px 11px;text-transform:none;letter-spacing:0;font-size:13px}.tabs button:hover,.tabs button[aria-pressed=true]{color:#073e37;background:#c2faab;border-color:#c2faab}output{display:block;margin:24px 0 0;color:#c2faab;font-size:clamp(24px,2.3vw,33px);line-height:1.14;font-weight:bold;letter-spacing:-.045em;overflow-wrap:anywhere}.bar{height:10px;background:#41716a;margin:8px 0}.bar b{height:100%;background:#bfffaa;display:block;transition:width .24s}.bar.alt b{background:#fff6e2}.nums{display:flex;justify-content:space-between;margin-top:13px;font-size:13px;overflow-wrap:anywhere;gap:10px}.note{font:14px/1.45 Arial;color:#c5d9d4;margin-top:16px}.row,.columns{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:54px 0;border-bottom:1px solid #a8b7a9}.stamp{display:block;margin-bottom:14px;color:#39645b}.point{font-size:34px;line-height:1.2;letter-spacing:-.045em;font-weight:bold;margin-bottom:12px}.point span{letter-spacing:0}aside{border-left:3px solid #dd532a;padding-left:25px}footer{flex-wrap:wrap}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ea793e;outline-offset:3px}
-@media(max-width:940px){.hero{grid-template-columns:36% 64%}.inputs{gap:8px}.route{flex-wrap:wrap}.route i{width:100%}.poster img{object-position:45% center}}@media(max-width:730px){main{width:100%}.hero,.row,.columns{display:block}.poster{min-height:0;height:clamp(145px,44vw,250px)}.poster img{object-position:50% 51%}.panel{padding:24px 5%}.route{padding:9px 5%;font-size:14px}.route i{width:auto;font-size:13px}h1{font-size:44px}.inputs{grid-template-columns:1.2fr 1fr 1fr;margin-top:16px}input{font-size:19px;padding:10px 4px}label{font-size:13px}nav{font-size:13px;padding:16px 0}.row,.columns{padding:34px 5%}aside,.columns article+article{margin-top:25px}.tabs button{padding:7px 9px}footer{justify-content:start}.tag{font-size:11px}}
-</style></head><body><nav><a href="https://0x4649584d45.github.io/">← Ningan Jiang</a><a href="https://github.com/0x4649584d45/airfreight-outlook">Research &amp; code ↗</a></nav>
-<main><section class="hero" id="scenario"><figure class="poster"><img alt="Illustration of a freighter over the Pacific" src="cover.webp"><figcaption class="route">PVG <b></b> LAX <i>Shanghai → Los Angeles</i></figcaption></figure>
-<div class="panel"><div class="tag">Airfreight Outlook &nbsp; / &nbsp; Two weeks to departure</div><h1>Lock or wait?</h1>
-<p class="sub">You have a firm offer for cargo space. How much would you pay for certainty? Try a different price for the day you fly.</p>
-<div class="inputs"><label>Chargeable kg<input id="qty" type="number" min=".01" step=".01" value="10000"></label><label>Lock · ¥/kg<input id="offer" type="number" min=".01" step=".01" value="41"></label><label>Wait · ¥/kg<input id="wait" type="number" min=".01" step=".01" value="40"></label></div>
-<div class="tabs" aria-label="Try waiting prices"><button data-price="40">Wait at ¥40</button><button data-price="equal">Break even</button><button data-price="42">Wait at ¥42</button></div>
-<output id="cost" aria-live="polite"></output><div id="bars"><div class="nums">Lock now <span id="a"></span></div><div class="bar"><b id="ab"></b></div><div class="nums">Wait <span id="b"></span></div><div class="bar alt"><b id="bb"></b></div></div>
-<p class="note">Illustrative rates in CNY, not market quotes. Freight only; delays and capacity shortfalls are excluded. Inputs stay in your browser.</p></div></section>
-<section class="row"><div><span class="stamp">The decision behind the tool</span><h2>Why use a scenario?</h2><p>I redirected a quoting prototype toward a manager’s decision about buying space. I wanted a price per kilogram for the same service, known at the time of the decision. Codex assisted with the research, modelling and software.</p></div>
-<aside><span class="stamp">PVG–LAX · Direct general cargo · 500 kg+</span><p>None of the 78 departure weeks reviewed by 30 November had a comparable, verifiable weekly buy rate. A global index can move without changing the price available to this buyer.</p><p>At the 7 and 14 December 2026 checks, neither the spot rate nor the two-week lock was available in the project records. Both checks preceded the 10:00 Shanghai cutoff. <a href="../docs/observations.md">Check log ↗</a></p></aside></section>
-<section class="columns"><article><span class="stamp">December 2026 estimate / airline yield</span><h3>Hong Kong → United States</h3><p class="point">USD 7.36 <span style="font:16px Arial">/ chargeable kg</span></p><p>Up 2.94% from October’s USD 7.15, carrying forward half the prior rise. A comparable December actual was still pending on 14 December. The available history cannot establish a typical error here.</p><p><a href="../magnitude/result.json">Projection and benchmark ↗</a></p></article>
-<article><span class="stamp">December 2026 estimate / declared freight</span><h3>Santiago → Miami</h3><p class="point">USD 1.88 <span style="font:16px Arial">/ gross kg</span></p><p>The forecast drop from September (USD 0.13/kg) is smaller than the average absolute miss across 12 historical decisions (USD 0.22/kg). Those months informed model choice. The series measures Chilean customs declarations, not Shanghai offers.</p><p><a href="../route_search/chile_model/frozen_2026-11-30/forecast.json">Frozen estimate ↗</a></p></article></section></main>
-<footer><a href="../README.md">Research guide</a><a href="../route_search/shanghai_experiment/readiness.json">Shanghai data check</a><a href="https://0x4649584d45.github.io/retail/">Next: two lamps, one return →</a></footer>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Airfreight pricing</title>
+<meta name="description" content="Compare the cost of reserving cargo space two weeks before departure with an estimated spot rate from Shanghai to Los Angeles.">
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{width:min(1060px,90%);margin:auto;background:#fdfdfa;color:#192a27;font:17px/1.56 "Segoe UI",Arial,sans-serif}
+h1,h2,p{margin:0}a{color:#07594f;text-underline-offset:4px}a:hover{color:#81432c}
+nav,footer,.nums,.tabs{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}nav,footer{padding:25px 0;font-size:16px}nav a{text-decoration:none;font-weight:550}nav{border-bottom:1px solid #d6dfdb}
+h1{font:normal clamp(42px,5vw,60px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:36px 0 13px}main>p{max-width:72ch}h2{font-size:25px;line-height:1.25;letter-spacing:-.025em;margin-bottom:12px}
+#calculator,.columns{display:grid;grid-template-columns:1fr 1fr;margin:32px 0 40px}#calculator{background:#e6f2ed;border-radius:7px;overflow:hidden;font-variant-numeric:tabular-nums}
+.panel,.totals{padding:34px}.totals{background:#094b45;color:white;display:flex;flex-direction:column;justify-content:center}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:15px 0 21px}label{display:block;font-size:16px;font-weight:550}label:first-child{grid-column:1/-1}input{display:block;font:600 21px/1.25 "Segoe UI",Arial,sans-serif;color:#173f38;padding:10px 12px;margin-top:6px;width:100%;min-width:0;border-radius:4px;border:1px solid #a6c1b7;background:#fff}
+.tabs{justify-content:flex-start;gap:7px}button{color:#124740;font:600 15px "Segoe UI",Arial,sans-serif;border:1px solid #768f84;border-radius:4px;cursor:pointer;padding:8px 12px;background:transparent}button[aria-pressed=true],button:hover{color:#fff;background:#094b45;border-color:#094b45}
+output{font-weight:600;font-size:25px;line-height:1.25;color:#dbf7ce;letter-spacing:-.02em;margin-bottom:12px}#bars{font-size:16px}.nums{margin:15px 0 6px}.bar{height:12px;background:#ffffff20}.bar b{height:100%;display:block;background:#bde8c1}.alt b{background:#f4f3dd}.note{font-size:15px;color:#deede7;margin-top:21px}
+.columns{gap:6%;padding-top:32px;border-top:1px solid #d6dfdb}p+p{margin-top:12px}.label{margin-bottom:9px;color:#485c57;font-size:15px}footer{border-top:1px solid #d6dfdb;margin-bottom:24px}
+@media(max-width:860px){#calculator,.columns{display:block}.columns>div+div{margin-top:26px}.panel,.totals{padding:24px}body{max-width:610px}}
+@media(max-width:520px){body{font-size:16px}nav,footer{font-size:15px;gap:9px}h1{margin-top:25px}.panel,.totals{padding:19px}#calculator{margin:21px 0 30px}h2,output{font-size:22px}.inputs{gap:11px;margin:10px 0 14px}button{font-size:14px;padding:8px 10px}label{font-size:15px}input{font-size:18px;padding:8px}.nums{font-size:15px;gap:7px}}
+</style></head>
+<body>
+<nav><a href="https://0x4649584d45.github.io/">← Ningan Jiang</a><a href="https://github.com/0x4649584d45/airfreight-outlook">Source code</a></nav>
+<main>
+<h1>Airfreight pricing</h1>
+<p>A forwarder can reserve cargo space two weeks before departure or pay the spot rate closer to the flight. Change either price to compare the cost of the same shipment.</p>
+<section id="calculator" aria-label="Booking cost calculator">
+  <div class="panel"><h2>Shanghai to Los Angeles</h2>
+    <div class="inputs">
+      <label>Chargeable weight (kg)<input id="qty" type="number" min=".01" step=".01" value="10000"></label>
+      <label>Early rate (¥/kg)<input id="offer" type="number" min=".01" step=".01" value="41"></label>
+      <label>Spot rate (¥/kg)<input id="wait" type="number" min=".01" step=".01" value="40"></label>
+    </div>
+    <div class="tabs" aria-label="Example spot rates"><button data-price="40">Spot ¥40</button><button data-price="equal">Same rate</button><button data-price="42">Spot ¥42</button></div>
+  </div>
+  <div class="totals">
+    <output id="cost" aria-live="polite"></output>
+    <div id="bars">
+      <div class="nums">Book early <span id="a"></span></div><div class="bar"><b id="ab"></b></div>
+      <div class="nums">Buy at departure <span id="b"></span></div><div class="bar alt"><b id="bb"></b></div>
+    </div>
+    <p class="note">These example prices cover freight only and assume space is available either way. Your inputs stay in this browser.</p>
+  </div>
+</section>
+<section class="columns">
+  <div><h2>The price a buyer could see</h2><p>The first prototype helped a forwarder quote a customer. I wanted to know how much the forwarder might pay for space. For that comparison I needed rates for the same service, with dates showing when the buyer could see them.</p><p>Codex carried out the initial research and implemented the models and calculator.</p></div>
+  <div><h2>Shanghai rate history</h2><p>We checked 78 departure weeks through 30 November 2026 for direct general cargo of at least 500 chargeable kg. None had a verifiable weekly rate on comparable terms.</p><p>On 7 and 14 December the project still lacked both prices when we checked, before the 10:00 Shanghai cutoff. The calculator therefore uses your assumptions. <a href="../docs/observations.md">Observation log</a></p></div>
+</section>
+<section class="columns">
+  <div><p class="label">December 2026 airline yield estimate</p><h2>Hong Kong to the United States</h2>
+  <p>The estimate of <strong>USD 7.36 per chargeable kg</strong> was 2.94% above October’s USD 7.15. It carried forward half the previous rise. A comparable December figure was still pending on 14 December. The short series leaves the usual forecast error unknown.</p><p><a href="../magnitude/result.json">Projection and benchmark</a></p></div>
+  <div><p class="label">December 2026 customs freight estimate</p><h2>Santiago to Miami</h2>
+  <p>The estimate of <strong>USD 1.88 per gross kg</strong> was USD 0.13 below September. The mean absolute error across 12 historical decisions was larger, at USD 0.22 per kg. Those months also informed model selection. The series measures freight declared to Chilean customs.</p><p><a href="../route_search/chile_model/frozen_2026-11-30/forecast.json">Archived estimate</a></p></div>
+</section></main>
+<footer><a href="../README.md">Research guide</a><a href="../route_search/shanghai_experiment/readiness.json">Shanghai data check</a><a href="https://0x4649584d45.github.io/">All projects</a></footer>
 <script>
 const el=id=>document.getElementById(id),ins=['qty','wait','offer'].map(el),out=el('cost'),btns=document.querySelectorAll('[data-price]');
 const cents=s=>{if(!/^\d+(\.\d{1,2})?$/.test(s)||s.length>15)return null;const [a,b='']=s.split('.');const n=BigInt(a)*100n+BigInt((b+'00').slice(0,2));return n>0n?n:null;};
@@ -23,7 +59,7 @@ function refresh(){const [qty,wait,offer]=ins.map(i=>cents(i.value));const inval
 btns.forEach(b=>b.setAttribute('aria-pressed',String(!invalid&&wait===(b.dataset.price==='equal'?offer:cents(b.dataset.price)))));
 el('bars').hidden=invalid;if(invalid){out.textContent='Enter three positive values, with at most two decimal places.';return}
 const premium=offer-wait,paid=(qty*(premium<0n?-premium:premium)+50n)/100n;
-out.textContent=premium===0n?'Both options cost the same.':paid===0n?'The difference is below CNY 0.005.':premium>0n?'Locking costs CNY '+fmt(paid)+' extra.':'Locking saves CNY '+fmt(paid)+'.';
+out.textContent=premium===0n?'Both options cost the same.':paid===0n?'The difference is below CNY 0.005.':premium>0n?'Booking early costs CNY '+fmt(paid)+' extra.':'Booking early saves CNY '+fmt(paid)+'.';
 for(const [id,price] of [['a',offer],['b',wait]]){el(id).textContent='¥'+fmt((qty*price+50n)/100n);el(id+'b').style.width=(Number(price)*100/Number(offer>wait?offer:wait))+'%'}}
 btns.forEach(b=>b.onclick=()=>{el('wait').value=b.dataset.price==='equal'?el('offer').value:b.dataset.price;refresh()});ins.forEach(i=>i.oninput=refresh);refresh();
 </script></body></html>

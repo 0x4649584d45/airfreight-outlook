@@ -1,6 +1,6 @@
-# Shanghai–Los Angeles · December observations
+# December price checks for Shanghai to Los Angeles
 
-[Try the scenarios](https://0x4649584d45.github.io/airfreight/) · [Eligibility protocol](../route_search/shanghai_experiment/PROTOCOL.md)
+[Try the scenarios](https://0x4649584d45.github.io/airfreight/) and [Eligibility protocol](../route_search/shanghai_experiment/PROTOCOL.md)
 
 For direct general cargo of at least 500 chargeable kg, the project requires matching fuel and security coverage, a comparable buyer and a documented time of availability. The table records what had reached the project **at the check**, before the 10:00 local decision cutoff.
 
